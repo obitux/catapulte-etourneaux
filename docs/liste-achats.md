@@ -6,10 +6,10 @@ Complète la [spécification](specification.md). Prix TTC relevés ou estimés l
 
 | Lot | Contenu | Articles | Avec ports et imprévus (+ 25 %) |
 |---|---|---|---|
-| **A** | essai manuel, sans moteur | 184 € | **≈ 230 €** |
-| **B** | motorisation, tir au bouton | 435 € | **≈ 545 €** |
+| **A** | essai manuel, matériel minimum | 37 € | **≈ 50 €** |
+| **B** | motorisation, verrou, tir au bouton | 576 € | **≈ 720 €** |
 | **C** | fonctionnement automatique | 121 € | **≈ 150 €** |
-| | **Total** | **740 €** | **≈ 925 €** |
+| | **Total** | **734 €** | **≈ 920 €** |
 
 **N'acheter que le lot A pour l'instant.** Il permet de vérifier que les oiseaux fuient. Les
 lots B et C n'ont de sens que si cet essai réussit.
@@ -24,26 +24,30 @@ Les prix relevés couvrent environ 43 % du montant ; le reste est estimé. Colon
 
 ## Lot A : essai manuel
 
+Le strict minimum pour savoir si les oiseaux fuient. Le montage est décrit dans la
+[spécification](specification.md#montage-de-létape-a).
+
 | Article | Qté | Total TTC | Prix | Où |
 |---|---|---|---|---|
-| Sandow gainé polyester 5 mm | 15 m | 12,00 € | page | [Liros, 0,80 €/m](https://croixdusudmarine.com/liros-sandow/366-liros-sandow-5mm.html) |
-| Sandow 8 mm (danseur) | 2 m | 5,00 € | estimé | accastilleur |
+| Sandow gainé polyester 5 mm | 8 m | 6,40 € | page | [Liros, 0,80 €/m](https://croixdusudmarine.com/liros-sandow/366-liros-sandow-5mm.html) |
 | Garcette Dyneema gainée 2 mm (bout de rappel) | 20 m | 13,90 € | page | [Uship 32262](https://www.uship.fr/default/mini-bobine-garcette-dyneemar-32262.html) |
-| Mousqueton de foc inox 55 mm (essais) | 3 | 13,68 € | page | [FIPS 453355, 4,56 €](https://accastillage-fips.fr/fr/mousqueton-a-ressort/429-mousqueton-de-foc-en-inox-316.html) |
-| Loquet rotatif inox à fermeture automatique, type Southco R4 | 1 | 25,00 € | estimé | quincaillerie, accastilleur |
-| Câble sous gaine type vélo, 2 m, et serre-câble | 1 | 8,00 € | estimé | magasin de vélos |
-| Goupille à bille inox et flamme rouge | 1 | 8,00 € | estimé | accastilleur |
-| Poulie simple pour bout de 2 à 6 mm, avec manille | 2 | 24,00 € | estimé | accastilleur |
-| Platine PEHD 10 mm, demi-colliers, visserie inox A4 | 1 lot | 20,00 € | estimé | découpe plastique |
-| Étrier, anneau, émerillon et manilles inox | 1 lot | 15,00 € | estimé | accastilleur |
-| Tissu sombre, rubans, jonc de fibre 4 mm, mousse | 1 lot | 20,00 € | estimé | mercerie, voilerie, frite de piscine |
-| Fil nylon pour le fusible (≈ 12 kg) | 1 | 4,00 € | estimé | articles de pêche |
-| Peson à bagages numérique | 1 | 10,00 € | estimé | supermarché |
-| Seau souple | 1 | 5,00 € | estimé | bricolage |
-| **Total lot A** | | **183,58 €** | | |
+| Mousqueton de foc inox 55 mm : 2 pour l'épouvantail, 1 pour le chariot haut | 3 | 13,68 € | page | [FIPS 453355, 4,56 €](https://accastillage-fips.fr/fr/mousqueton-a-ressort/429-mousqueton-de-foc-en-inox-316.html) |
+| Mousse souple (nez et tampon) | 1 | 3,00 € | estimé | frite de piscine |
+| **Total lot A** | | **36,98 €** | | |
 
-La longueur de sandow couvre deux jeux de 6,1 m. Couper à 6,1 m : l'écart de longueur du
-pataras se rattrape avec la drisse. **Mesurer le diamètre du câble** avant de choisir les mousquetons.
+**À récupérer, sans rien acheter :**
+
+- tissu sombre, rubans et une baguette légère pour l'épouvantail ;
+- deux bouts de 4 à 6 mm, d'environ 2 m, pour la retenue et la sécurité ;
+- une ficelle de 5 m pour le tir ;
+- deux seaux : un pour le mou, un à remplir d'eau pour mesurer la tension.
+
+**Avant de commander**, vérifier les hypothèses H2 à H5 de la
+[spécification](specification.md#3-hypothèses-à-vérifier-à-bord) : le diamètre du câble décide des
+mousquetons, et un pataras en deux parties arrête tout.
+
+Les 8 m de sandow donnent un jeu de 6,1 m, une boucle d'amortisseur et les nœuds, sans rechange.
+Trois vendeurs font trois ports : grouper chez un seul accastilleur, même un peu plus cher à l'article.
 
 ## Lot B : motorisation
 
@@ -67,7 +71,18 @@ pataras se rattrape avec la drisse. **Mesurer le diamètre du câble** avant de 
 | Bouton de tir, voyant et buzzer étanches | 1 lot | 15,00 € | estimé | composants |
 | Mousqueton de foc bronze 50 mm (définitifs) | 3 | 57,15 € | page | [Boatique W72486, 19,05 €](http://www.boatique.fr/accastillage/mousquetons-crochets-inox/mousqueton-de-foc-details-1643.html) |
 | Visserie, sangles, contreplaqué du socle | 1 lot | 20,00 € | estimé | bricolage |
-| **Total lot B** | | **434,80 €** | | |
+| Loquet rotatif inox à fermeture automatique, type Southco R4 | 1 | 25,00 € | estimé | quincaillerie, accastilleur |
+| Câble sous gaine type vélo, 2 m, et serre-câble | 1 | 8,00 € | estimé | magasin de vélos |
+| Goupille à bille inox et flamme rouge | 1 | 8,00 € | estimé | accastilleur |
+| Poulie simple pour bout de 2 à 6 mm, avec manille | 2 | 24,00 € | estimé | accastilleur |
+| Sandow 8 mm (danseur) | 2 m | 5,00 € | estimé | accastilleur |
+| Platine PEHD 10 mm, demi-colliers, visserie inox A4 | 1 lot | 20,00 € | estimé | découpe plastique |
+| Étrier, anneau, émerillon et manilles inox | 1 lot | 15,00 € | estimé | accastilleur |
+| Épouvantail définitif : tissu, rubans, jonc de fibre 4 mm | 1 lot | 17,00 € | estimé | mercerie, voilerie |
+| Fil nylon pour le fusible (≈ 12 kg) | 1 | 4,00 € | estimé | articles de pêche |
+| Peson à bagages numérique | 1 | 10,00 € | estimé | supermarché |
+| Seau souple | 1 | 5,00 € | estimé | bricolage |
+| **Total lot B** | | **575,80 €** | | |
 
 Le moteur existe en huit rapports et deux bobinages : vérifier **12 V, 1280, 212:1** à la commande.
 

@@ -27,7 +27,12 @@ que tout le reste.
 
 ## Essai manuel avant de motoriser
 
-Un sandow fin, un verrou libéré par une ficelle à distance, un bout de rappel à la main.
+Le minimum de matériel, environ 50 € : un sandow de 5 mm, un nœud largable libéré par une ficelle à
+distance, un bout de rappel à la main. Pas de loquet ni de poste bas à ce stade : ils n'apprennent rien
+sur les oiseaux. [Montage détaillé](../specification.md#montage-de-létape-a).
+
+Un test témoin, l'épouvantail hissé vite à la main avec la drisse, sert de comparaison.
+
 Personne au-dessus de l'épouvantail ni près du pataras une fois armé ; lunettes de protection.
 
 **On continue si**, sur plusieurs tirs :

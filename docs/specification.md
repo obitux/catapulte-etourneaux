@@ -24,7 +24,7 @@ un sandow. Un treuil le ramène et le réarme en 2 min 30.
 | Énergie stockée | 61 à 101 J |
 | Temps de réarmement | ≈ 2 min 30 |
 | Alimentation | 12 V du bord, moins de 4 Ah par jour |
-| Budget | ≈ 230 € pour l'essai manuel, ≈ 925 € au total, hors détection ([détail](liste-achats.md)) |
+| Budget | ≈ 50 € pour l'essai manuel, ≈ 920 € au total, hors détection ([détail](liste-achats.md)) |
 
 **Trois points à retenir :**
 
@@ -46,17 +46,51 @@ motorisée (solution de repli).
 
 | Étape | Contenu | On passe à la suite si |
 |---|---|---|
-| **A. Essai manuel** | catapulte complète, tirée à la ficelle et ramenée à la main | les critères de la décision 0001 sont remplis |
-| **B. Motorisation** | treuil, verrou commandé, bouton | 50 cycles sur table puis 20 à bord, sans intervention |
+| **A. Essai manuel** | matériel minimum : nœud largable, tir à la ficelle, réarmement à la main | les critères de la décision 0001 sont remplis |
+| **B. Motorisation** | poste bas, treuil, verrou commandé, bouton | 50 cycles sur table puis 20 à bord, sans intervention |
 | **C. Automatisation** | détection, vent, présence à bord | deux semaines de marche surveillée |
 
 L'essai A doit se faire **cet hiver, tant que les étourneaux sont là**.
+
+### Montage de l'étape A
+
+Une seule question : **les oiseaux fuient-ils, haubans compris ?** Le poste bas de la
+[partie 6](#6-mécanique) n'est donc pas construit, et rien n'est acheté pour la suite.
+
+| Fonction | Étape A | Étape B |
+|---|---|---|
+| Verrou | boucle de l'épouvantail retenue à 1,5 m par un bout frappé sur la cadène, avec un nœud largable | loquet inox sur platine |
+| Tir | ficelle de 5 m, tirée depuis la descente | servo |
+| Sécurité | second bout, de la cadène à la boucle de l'épouvantail | goupille |
+| Réarmement | à la main, 2 à 3,4 kg à tirer | treuil |
+| Mou | rangé à la main dans un seau | extracteur |
+| Arrêt en haut | bout de rappel frappé sur la cadène par une boucle de 50 cm en sandow de 5 mm, puis tampon | danseur, puis tampon |
+| Chariot haut | mousqueton, boucle de cordage et tampon de mousse | anneau et émerillon inox |
+
+**Pour chaque tir**
+
+1. Tirer le bout de rappel jusqu'à ce que l'épouvantail arrive à la retenue.
+2. Attacher le bout de sécurité, puis faire le nœud largable.
+3. Ranger le mou dans le seau, sans boucle qui traîne. Ne rien garder autour de la main ou du pied.
+4. Dégager la zone, puis retirer la sécurité en restant sur le côté, jamais au-dessus de l'épouvantail.
+5. Reculer jusqu'à la descente, se cacher et attendre les oiseaux.
+6. Tirer la ficelle.
+
+Se cacher compte : si les oiseaux partent parce qu'ils voient quelqu'un, l'essai ne prouve rien.
+Quelqu'un reste à bord tant que le système est armé, 2 h au plus. Pour désarmer sans tirer :
+sécurité attachée, reprendre le mou, tenir la charge au bout de rappel, défaire le nœud puis la
+sécurité, et laisser remonter doucement.
+
+**Test témoin, sans sandow.** L'épouvantail est accroché directement à la drisse et hissé à la main,
+le plus vite possible, le bout de rappel servant à le redescendre. S'il fait fuir les oiseaux aussi bien
+que la catapulte, la boucle motorisée suffit. S'il échoue, cela n'écarte que la boucle lente : à la
+main, on n'atteint pas les 5 m/s de la boucle rapide.
 
 ## 3. Hypothèses à vérifier à bord
 
 | N° | Hypothèse | Comment vérifier | Si c'est faux |
 |---|---|---|---|
-| H1 | pataras de 15,1 m, pied à 5,2 m du mât : **valeur retenue par Kevin** | à l'installation, tension au peson | régler la hauteur du chariot haut avec la drisse |
+| H1 | pataras de 15,1 m, pied à 5,2 m du mât : **valeur retenue par Kevin** | à l'installation, tension au seau d'eau ou au peson | régler la hauteur du chariot haut avec la drisse |
 | H2 | câble de 6 à 7 mm | pied à coulisse | changer de mousquetons |
 | H3 | **pataras d'une seule pièce** : ni patte d'oie, ni isolateur, ni antenne | jumelles | **bloquant** : course réduite ou autre guide |
 | H4 | une drisse libre sort près du pataras en tête de mât | hisser un poids témoin | utiliser la balancine |
@@ -155,13 +189,15 @@ Le tampon du chariot haut est la deuxième butée, si le fusible ou le bout de r
 
 ### Poste bas
 
+À partir de l'étape B. L'étape A s'en passe : voir son [montage](#montage-de-létape-a).
+
 ![Poste bas](schemas/poste-bas.svg)
 
 | Élément | Spécification |
 |---|---|
 | Platine | PEHD 10 mm, centrée sur le pataras par des demi-colliers souples. L'effort passe par une **retenue vers la cadène**, pas par serrage du câble |
 | Verrou | loquet rotatif inox : se ferme seul sur l'étrier, tenu fermé par ressort, tenue d'au moins 300 N, fermeture sous 50 N |
-| Commande du verrou | servo dans le coffret, câble sous gaine jusqu'au levier. Pour l'essai A, une ficelle de 5 m |
+| Commande du verrou | servo dans le coffret, câble sous gaine jusqu'au levier |
 | Goupille | bille inox, bloque le levier, flamme rouge « RETIRER AVANT TIR » |
 | Bout de rappel | Dyneema gainée de 2 mm, 20 m |
 | Danseur | poulie retenue par la boucle de sandow de 8 mm. Il amortit l'arrêt et indique si le bout est tendu |
@@ -271,6 +307,9 @@ protégées, peuvent aussi se poser là.
 
 ## 9. Installation et dépose
 
+Procédure du système motorisé, à partir de l'étape B. Pour l'étape A, seuls les points 3 et 4 s'appliquent,
+bout de rappel frappé sur la cadène ; la suite est dans le [montage](#montage-de-létape-a).
+
 **Installer**
 
 1. Goupille en place, 12 V coupé.
@@ -285,21 +324,23 @@ bas, sans monter au mât.
 
 ## 10. Plan d'essais
 
-| Ordre | Essai | Critère |
-|---|---|---|
-| 1 | Peson : tension du sandow à 50, 75 et 100 % | 20 à 33 N à 100 % |
-| 2 | Peson : perte de tension après 2 h puis 8 h tendu | moins de 20 % |
-| 3 | Verrou : 50 ouvertures sous 40 N, puis charge de 300 N | aucun raté, aucune ouverture seule |
-| 4 | À bord, sans oiseaux : tirs à 50, 75 puis 100 % d'allongement | E1, E2, rien ne coince |
-| 5 | **À bord, avec oiseaux : 10 tirs sur plusieurs jours** | critères de la décision 0001, E10 |
-| 6 | Extracteur sur table : 50 dons de mou, bout sec puis mouillé | aucun emmêlement |
-| 7 | Cycle motorisé, puis chaque règle de sécurité | E3, E7, E8 |
-| 8 | Marche automatique surveillée, deux semaines | 95 % de cycles réussis |
+| Ordre | Étape | Essai | Critère |
+|---|---|---|---|
+| 1 | A | Seau d'eau pendu à 1 m de sandow, rempli litre par litre jusqu'à doubler sa longueur (1 L = 1 kg) | 2 à 3,4 kg, seau compris |
+| 2 | A | Nœud largable : 20 largages à la ficelle sous un seau de 4 kg, dont un après 2 h d'attente | aucun raté, aucun glissement |
+| 3 | A | Témoin, avec oiseaux : 5 montées à la main à la drisse | noter combien partent, et d'où |
+| 4 | A | À bord, sans oiseaux : tirs à 50, 75 puis 100 % d'allongement | E1, E2, rien ne coince |
+| 5 | A | **À bord, avec oiseaux : 10 tirs sur plusieurs jours**, en refaisant le témoin certains jours | critères de la décision 0001, E10 |
+| 6 | B | Peson : perte de tension après 2 h puis 8 h tendu | moins de 20 % |
+| 7 | B | Verrou : 50 ouvertures sous 40 N, puis charge de 300 N | aucun raté, aucune ouverture seule |
+| 8 | B | Extracteur sur table : 50 dons de mou, bout sec puis mouillé | aucun emmêlement |
+| 9 | B | Cycle motorisé, puis chaque règle de sécurité | E3, E7, E8 |
+| 10 | C | Marche automatique surveillée, deux semaines | 95 % de cycles réussis |
 
 À noter pour chaque tir avec oiseaux : heure, vent, nombre d'oiseaux par zone (tête de mât, pataras,
 haubans), combien partent, délai de retour. C'est ce qui dira s'ils s'habituent.
 
-Les essais 1 à 5 forment l'étape A. **Kevin décide au vu de l'essai 5 si on achète la suite.**
+**Kevin décide au vu de l'essai 5 si on achète la suite.**
 
 ## 11. Décisions de Kevin
 
