@@ -24,7 +24,7 @@ un sandow. Un treuil le ramène et le réarme en 2 min 30.
 | Énergie stockée | 61 à 101 J |
 | Temps de réarmement | ≈ 2 min 30 |
 | Alimentation | 12 V du bord, moins de 4 Ah par jour |
-| Budget | ≈ 240 € pour l'essai manuel, ≈ 940 € au total, hors détection ([détail](liste-achats.md)) |
+| Budget | ≈ 230 € pour l'essai manuel, ≈ 925 € au total, hors détection ([détail](liste-achats.md)) |
 
 **Trois points à retenir :**
 

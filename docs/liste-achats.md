@@ -6,10 +6,10 @@ Complète la [spécification](specification.md). Prix TTC relevés ou estimés l
 
 | Lot | Contenu | Articles | Avec ports et imprévus (+ 25 %) |
 |---|---|---|---|
-| **A** | essai manuel, sans moteur | 194 € | **≈ 240 €** |
+| **A** | essai manuel, sans moteur | 184 € | **≈ 230 €** |
 | **B** | motorisation, tir au bouton | 435 € | **≈ 545 €** |
 | **C** | fonctionnement automatique | 121 € | **≈ 150 €** |
-| | **Total** | **750 €** | **≈ 940 €** |
+| | **Total** | **740 €** | **≈ 925 €** |
 
 **N'acheter que le lot A pour l'instant.** Il permet de vérifier que les oiseaux fuient. Les
 lots B et C n'ont de sens que si cet essai réussit.
@@ -39,9 +39,8 @@ Les prix relevés couvrent environ 43 % du montant ; le reste est estimé. Colon
 | Tissu sombre, rubans, jonc de fibre 4 mm, mousse | 1 lot | 20,00 € | estimé | mercerie, voilerie, frite de piscine |
 | Fil nylon pour le fusible (≈ 12 kg) | 1 | 4,00 € | estimé | articles de pêche |
 | Peson à bagages numérique | 1 | 10,00 € | estimé | supermarché |
-| Lunettes de protection | 2 | 10,00 € | estimé | bricolage |
 | Seau souple | 1 | 5,00 € | estimé | bricolage |
-| **Total lot A** | | **193,58 €** | | |
+| **Total lot A** | | **183,58 €** | | |
 
 La longueur de sandow couvre deux jeux de 6,1 m. Couper à 6,1 m : l'écart de longueur du
 pataras se rattrape avec la drisse. **Mesurer le diamètre du câble** avant de choisir les mousquetons.
