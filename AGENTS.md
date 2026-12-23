@@ -1,0 +1,2 @@
+- Écrire les messages de commit au format Conventional Commits.
+- Travailler en trunk-based development : petits commits directement sur `main`.
