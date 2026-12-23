@@ -5,12 +5,14 @@ Usage :
     python3 outils/dimensionnement.py                  # valeurs de la spécification
     python3 outils/dimensionnement.py --pataras 14.6   # après mesure sur le bateau
     python3 outils/dimensionnement.py --svg docs/schemas/profil-tir.svg
+    python3 outils/dimensionnement.py --json docs/assets/tir.json   # animation du site
 
 Modèle : mouvement en une dimension le long du pataras. Le sandow est un ressort
 linéaire dont une part de l'énergie est perdue. Ce sont des ordres de grandeur, à
 recaler sur le premier essai filmé.
 """
 import argparse
+import json
 import math
 from dataclasses import dataclass, replace
 
@@ -161,17 +163,36 @@ def svg(c, chemin):
         f.write("\n".join(o) + "\n")
 
 
+def exporter_json(c, chemin):
+    """Courbes du sandow retenu, rejouées par la page d'accueil du site."""
+    g_m, mini, maxi = SANDOWS["1 x 5 mm"]
+    tirs = {}
+    for nom, force in (("fort", maxi), ("faible", mini)):
+        r = tirer(c, force, g_m)
+        tirs[nom] = {"force": force, "atteint": r["atteint"], "repos": round(r["repos"], 2),
+                     "courbe": [[round(q, 3) for q in point] for point in r["courbe"]]}
+    donnees = {"pataras": c.pataras, "verrou": c.marge_basse, "epouvantail": c.epouvantail,
+               "sandow_repos": round(c.sandow_repos, 2), "sandow_tendu": round(c.sandow_tendu, 2),
+               "course": round(c.course, 2), "tirs": tirs}
+    with open(chemin, "w", encoding="utf-8") as f:
+        json.dump(donnees, f, separators=(",", ":"))
+        f.write("\n")
+
+
 def main():
     p = argparse.ArgumentParser(description="Dimensionnement de la catapulte")
     p.add_argument("--pataras", type=float, help="longueur mesurée, en mètres")
     p.add_argument("--masse", type=float, help="masse de l'épouvantail, en kg")
     p.add_argument("--allongement", type=float, help="1.0 = 100 %%")
     p.add_argument("--svg", help="écrit aussi le graphique dans ce fichier")
+    p.add_argument("--json", help="écrit aussi les courbes du site dans ce fichier")
     a = p.parse_args()
-    c = replace(Config(), **{k: v for k, v in vars(a).items() if v is not None and k != "svg"})
+    c = replace(Config(), **{k: v for k, v in vars(a).items() if v is not None and k not in ("svg", "json")})
     rapport(c)
     if a.svg:
         svg(c, a.svg)
+    if a.json:
+        exporter_json(c, a.json)
 
 
 if __name__ == "__main__":
