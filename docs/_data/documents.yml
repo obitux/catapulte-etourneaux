@@ -1,0 +1,21 @@
+- url: /contexte.html
+  titre: Contexte
+  contenu: le problème, les contraintes, ce qu'on ne sait pas encore
+- url: /solutions.html
+  titre: Solutions étudiées
+  contenu: toutes les pistes, retenues ou non
+- url: /matrice-decision.html
+  titre: Matrice de décision
+  contenu: la comparaison pondérée, critère par critère
+- url: /decisions/0001-catapulte-a-sandow.html
+  titre: Décision 0001
+  contenu: pourquoi la catapulte, et quand y renoncer
+- url: /domaine.html
+  titre: Modèle du domaine
+  contenu: le vocabulaire, les états, les règles de sécurité
+- url: /specification.html
+  titre: Spécification
+  contenu: dimensions, mécanique, commande, sécurité, essais
+- url: /liste-achats.html
+  titre: Liste d'achats
+  contenu: les pièces et leur prix, par étape

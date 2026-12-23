@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>{% include tete.html %}</head>
+<body>
+{% include entete.html %}
+<div class="page-doc">
+  <nav class="sommaire" aria-label="Documents">
+    <ul>
+      {% for d in site.data.documents %}<li><a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.titre }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <main id="contenu" class="texte">
+{% assign outils = site.depot | append: '/blob/main/outils/' %}
+{{ content | replace: '"../outils/', '"OUTILS/' | replace: 'OUTILS/', outils }}
+    <p class="source"><a href="{{ site.depot }}/blob/main/docs/{{ page.path }}">Voir ce document sur GitHub</a></p>
+  </main>
+</div>
+{% include pied.html %}
+<script src="{{ '/assets/doc.js' | relative_url }}" type="module"></script>
+</body>
+</html>

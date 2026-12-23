@@ -1,0 +1,7 @@
+title: Catapulte à étourneaux
+description: Un épouvantail propulsé par un sandow le long du pataras d'un voilier, pour faire fuir les étourneaux. Projet en conception.
+lang: fr
+depot: https://github.com/obitux/catapulte-etourneaux
+defaults:
+  - scope: { path: "" }
+    values: { layout: doc }
