@@ -1,0 +1,33 @@
+# Catapulte à étourneaux
+
+Faire fuir les étourneaux qui se posent dans le gréement d'un voilier habité
+(Jeanneau Melody), en propulsant un épouvantail le long du pataras.
+
+![Cycle de la catapulte](docs/schemas/cycle.svg)
+
+**État : conception.** Rien n'est encore construit ni testé. Tous les chiffres
+sont des ordres de grandeur calculés, pas des mesures.
+
+## Principe
+
+1. **Armé** : l'épouvantail est verrouillé en bas, le sandow est tendu depuis la tête de mât.
+2. **Tir** : le verrou s'ouvre, le sandow propulse l'épouvantail vers le haut, guidé par le pataras.
+3. **Repos** : il retombe et pend à mi-hauteur, retenu par le sandow.
+4. **Retour** : un treuil le tire en bas, ce qui retend aussi le sandow.
+
+## Documentation
+
+| Document | Contenu |
+|---|---|
+| [Contexte](docs/contexte.md) | problème, contraintes, ce qu'on ne sait pas encore |
+| [Solutions](docs/solutions.md) | toutes les pistes étudiées, retenues ou non |
+| [Matrice de décision](docs/matrice-decision.md) | comparaison pondérée |
+| [Décision 0001](docs/decisions/0001-catapulte-a-sandow.md) | pourquoi la catapulte, et quand y renoncer |
+| [Modèle du domaine](docs/domaine.md) | vocabulaire, sous-domaines, états, règles de sécurité |
+
+À venir : les spécifications du prototype.
+
+## Détection des oiseaux
+
+La catapulte se déclenche d'abord au bouton. Pour l'automatiser, plusieurs pistes de détection
+sont ouvertes : voir [Modèle du domaine](docs/domaine.md#pistes-de-détection).
