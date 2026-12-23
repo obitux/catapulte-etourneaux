@@ -44,7 +44,9 @@ thead th { border-bottom-color: var(--encre-2); }
 /* Accueil */
 .accueil > section + section { margin-top: clamp(3rem, 7vw, 5rem); }
 .accueil > section > :is(p, ul) { max-width: 42rem; }
-.ouverture { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); gap: 2rem 4rem; align-items: center; }
+.ouverture { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); grid-template-rows: auto 1fr; gap: 0 4rem; padding-top: 1rem; }
+.scene { grid-area: 1 / 2 / 3 / 3; }
+.pupitre { grid-column: 1; }
 .chapo { font-size: 1.25rem; line-height: 1.5; }
 .etat { color: var(--encre-2); }
 .scene { width: 100%; max-height: 84vh; overflow: visible; }
@@ -102,7 +104,10 @@ figcaption { color: var(--encre-2); font-size: .97rem; }
 
 @media (max-width: 52rem) {
   .ouverture, .cote-a-cote { grid-template-columns: minmax(0, 1fr); }
-  .scene { max-width: 24rem; margin-inline: auto; }
+  .ouverture { grid-template-rows: none; }
+  /* Dessin et bouton tiennent ensemble à l'écran : le tir dure une seconde. */
+  .scene { grid-area: auto; max-height: 58vh; margin-top: 1rem; }
+  .commandes { margin-top: 1rem; }
   .page-doc { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-top: .5rem; }
   .sommaire ul { position: static; display: flex; flex-wrap: wrap; gap: 0 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--trait); }
   /* Les schémas restent lisibles : on les fait défiler plutôt que de les réduire. */

@@ -15,22 +15,6 @@ layout: null
     à l'arrière du bateau. Il monte de 11 mètres en une seconde environ, puis un treuil le ramène en bas.</p>
     <p class="etat"><strong>Projet en conception.</strong> Rien n'est encore construit ni testé.
     Les chiffres de cette page sont calculés, pas mesurés.</p>
-
-    <form class="commandes" id="commandes" hidden>
-      <button type="submit" id="tirer">Tirer</button>
-      <fieldset>
-        <legend>Sandow de 5 mm</legend>
-        <label><input type="radio" name="sandow" value="fort" checked> fort (33 N)</label>
-        <label><input type="radio" name="sandow" value="faible"> faible (20 N)</label>
-      </fieldset>
-      <label><input type="checkbox" id="ralenti"> au ralenti, 5 fois plus lent</label>
-    </form>
-    <dl class="mesures" id="mesures" hidden>
-      <div><dt>Temps</dt><dd><span id="m-t">0,00</span> s</dd></div>
-      <div><dt>Distance</dt><dd><span id="m-x">0,0</span> m</dd></div>
-      <div><dt>Vitesse</dt><dd><span id="m-v">0,0</span> m/s</dd></div>
-    </dl>
-    <p class="phase" id="phase" role="status"></p>
   </div>
 
   <svg class="scene" viewBox="196 58 424 640" role="img" aria-labelledby="scene-titre">
@@ -52,6 +36,24 @@ layout: null
       <text x="586" y="540" text-anchor="start">verrou</text><text x="592" y="618">treuil</text>
     </g>
   </svg>
+
+  <div class="pupitre">
+    <form class="commandes" id="commandes" hidden>
+      <button type="submit" id="tirer">Tirer</button>
+      <fieldset>
+        <legend>Sandow de 5 mm</legend>
+        <label><input type="radio" name="sandow" value="fort" checked> fort (33 N)</label>
+        <label><input type="radio" name="sandow" value="faible"> faible (20 N)</label>
+      </fieldset>
+      <label><input type="checkbox" id="ralenti"> au ralenti, 5 fois plus lent</label>
+    </form>
+    <dl class="mesures" id="mesures" hidden>
+      <div><dt>Temps</dt><dd><span id="m-t">0,00</span> s</dd></div>
+      <div><dt>Distance</dt><dd><span id="m-x">0,0</span> m</dd></div>
+      <div><dt>Vitesse</dt><dd><span id="m-v">0,0</span> m/s</dd></div>
+    </dl>
+    <p class="phase" id="phase" role="status"></p>
+  </div>
 </section>
 
 <section>
