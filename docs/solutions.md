@@ -31,7 +31,9 @@ en bas, on le verrouille, puis on le lâche.
 | Énergie pour atteindre le haut | 0,4 × 9,81 × 11 ≈ 43 J |
 | Vitesse quand le sandow se détend | ≈ 15 m/s (55 km/h) |
 
-Un sandow fin (3 à 4 mm) devrait suffire. Un gros sandow stockerait beaucoup trop d'énergie.
+Il faut un sandow de 5 mm : d'après la fiche Marlow, un 4 mm ne donne que 13 à 20 N à 100 %
+d'allongement. Un gros sandow stockerait beaucoup trop d'énergie. Calcul détaillé, pertes
+comprises, dans la [spécification](specification.md#5-dimensionnement).
 
 - **Pour** : départ brutal, rien ne bouge avant le tir, moteur peu puissant.
 - **Contre** : verrou et gestion du mou à fiabiliser, énergie stockée, sandow qui

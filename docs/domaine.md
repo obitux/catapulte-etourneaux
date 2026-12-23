@@ -12,6 +12,8 @@ Les mêmes mots partout : documents, plans et code.
 | Sandow | l'élastique qui propulse l'épouvantail |
 | Verrou | la pièce qui retient l'épouvantail en bas |
 | Bout de rappel | le bout fin entre l'épouvantail et le treuil ; limite aussi la course |
+| Danseur | la poulie retenue par un sandow, qui amortit l'arrêt et indique si le bout est tendu |
+| Extracteur | les galets qui poussent le mou hors du treuil |
 | Mou | la longueur de bout de rappel libérée avant le tir |
 | Armer | tirer l'épouvantail au verrou, puis donner le mou |
 | Tirer | ouvrir le verrou |

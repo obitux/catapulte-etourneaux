@@ -24,8 +24,10 @@ sont des ordres de grandeur calculés, pas des mesures.
 | [Matrice de décision](docs/matrice-decision.md) | comparaison pondérée |
 | [Décision 0001](docs/decisions/0001-catapulte-a-sandow.md) | pourquoi la catapulte, et quand y renoncer |
 | [Modèle du domaine](docs/domaine.md) | vocabulaire, sous-domaines, états, règles de sécurité |
+| [Spécification](docs/specification.md) | dimensions, mécanique, commande, sécurité, essais |
+| [Liste d'achats](docs/liste-achats.md) | pièces et budget, par étape |
 
-À venir : les spécifications du prototype.
+Les calculs se refont avec `python3 outils/dimensionnement.py`.
 
 ## Détection des oiseaux
 
