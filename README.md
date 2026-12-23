@@ -3,6 +3,8 @@
 Faire fuir les étourneaux qui se posent dans le gréement d'un voilier habité
 (Jeanneau Melody), en propulsant un épouvantail le long du pataras.
 
+**[Voir le site du projet](https://obitux.github.io/catapulte-etourneaux/)**, avec le tir simulé en temps réel.
+
 ![Cycle de la catapulte](docs/schemas/cycle.svg)
 
 **État : conception.** Rien n'est encore construit ni testé. Tous les chiffres
@@ -28,6 +30,10 @@ sont des ordres de grandeur calculés, pas des mesures.
 | [Liste d'achats](docs/liste-achats.md) | pièces et budget, par étape |
 
 Les calculs se refont avec `python3 outils/dimensionnement.py`.
+
+Le site est produit par GitHub Pages à partir du dossier `docs/` : modifier un document et
+pousser sur `main` suffit. Si le calcul change, regénérer aussi l'animation avec
+`--json docs/assets/tir.json`.
 
 ## Détection des oiseaux
 
