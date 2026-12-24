@@ -1,7 +1,7 @@
 # 0001. Propulser l'épouvantail avec une catapulte à sandow
 
 - **Date** : 23 décembre 2026
-- **Statut** : acceptée, à confirmer par l'essai manuel
+- **Statut** : remplacée le 24 décembre 2026 par la [décision 0002](0002-boucle-motorisee-rapide.md), avant tout essai
 - **Décideur** : Kevin
 
 ## Contexte
@@ -29,7 +29,7 @@ que tout le reste.
 
 Le minimum de matériel, environ 50 € : un sandow de 5 mm, un nœud largable libéré par une ficelle à
 distance, un bout de rappel à la main. Pas de loquet ni de poste bas à ce stade : ils n'apprennent rien
-sur les oiseaux. [Montage détaillé](../specification.md#montage-de-létape-a).
+sur les oiseaux. [Montage détaillé](https://github.com/obitux/catapulte-etourneaux/blob/b1ca9fd/docs/specification.md#montage-de-létape-a).
 
 Un test témoin, l'épouvantail hissé vite à la main avec la drisse, sert de comparaison.
 

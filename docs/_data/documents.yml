@@ -7,9 +7,12 @@
 - url: /matrice-decision.html
   titre: Matrice de décision
   contenu: la comparaison pondérée, critère par critère
+- url: /decisions/0002-boucle-motorisee-rapide.html
+  titre: Décision 0002
+  contenu: pourquoi la boucle motorisée, et quand y renoncer
 - url: /decisions/0001-catapulte-a-sandow.html
   titre: Décision 0001
-  contenu: pourquoi la catapulte, et quand y renoncer
+  contenu: la catapulte à sandow, remplacée
 - url: /domaine.html
   titre: Modèle du domaine
   contenu: le vocabulaire, les états, les règles de sécurité

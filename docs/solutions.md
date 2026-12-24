@@ -2,11 +2,22 @@
 
 | Solution | Statut |
 |---|---|
-| [Catapulte à sandow](#catapulte-à-sandow) | **retenue** |
-| [Boucle motorisée](#boucle-motorisée) | solution de repli |
+| [Boucle motorisée](#boucle-motorisée) | **retenue**, version rapide ([décision 0002](decisions/0002-boucle-motorisee-rapide.md)) |
+| [Catapulte à sandow](#catapulte-à-sandow) | abandonnée avant essai |
 | [Cris de détresse](#cris-de-détresse) | complément possible |
 | [Secoueur de gréement](#secoueur-de-gréement) | écartée |
 | [Autres pistes](#autres-pistes) | écartées |
+
+## Boucle motorisée
+
+Un bout fin sans fin passe dans une poulie en haut (hissée par la drisse) et sur une
+poulie motorisée en bas. L'épouvantail, fixé à un brin, monte et descend.
+
+- **Pour** : une seule pièce motrice, retour intégré, passages répétés, patine en cas de blocage.
+- **Contre** : moins surprenant ; 6 s de montée à 2 m/s, 2,7 s à 5 m/s. Le bout peut patiner
+  une fois mouillé, et les deux brins peuvent s'emmêler.
+
+**Version retenue : 5 m/s.** Détails dans la [spécification](specification.md).
 
 ## Catapulte à sandow
 
@@ -33,22 +44,11 @@ en bas, on le verrouille, puis on le lâche.
 
 Il faut un sandow de 5 mm : d'après la fiche Marlow, un 4 mm ne donne que 13 à 20 N à 100 %
 d'allongement. Un gros sandow stockerait beaucoup trop d'énergie. Calcul détaillé, pertes
-comprises, dans la [spécification](specification.md#5-dimensionnement).
+comprises, dans la [spécification de la catapulte](https://github.com/obitux/catapulte-etourneaux/blob/b1ca9fd/docs/specification.md#5-dimensionnement).
 
 - **Pour** : départ brutal, rien ne bouge avant le tir, moteur peu puissant.
 - **Contre** : verrou et gestion du mou à fiabiliser, énergie stockée, sandow qui
   s'use (UV, tension prolongée), un seul tir par réarmement.
-
-## Boucle motorisée
-
-Un bout fin sans fin passe dans une poulie en haut (hissée par la drisse) et sur une
-poulie motorisée en bas. L'épouvantail, fixé à un brin, monte et descend.
-
-- **Pour** : une seule pièce motrice, retour intégré, passages répétés, patine en cas de blocage.
-- **Contre** : moins surprenant ; 6 s de montée à 2 m/s, 2 à 3 s à 5 m/s.
-
-Elle réutilise la drisse, l'épouvantail et les mousquetons de la catapulte : c'est le
-repli naturel.
 
 ## Cris de détresse
 

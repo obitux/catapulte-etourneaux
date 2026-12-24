@@ -31,4 +31,4 @@ personne n'est là pour les chasser.
 4. Pataras d'une seule pièce, ou avec patte d'oie ou isolateur ?
 5. Quelle drisse est libre au port, et où sort-elle en tête de mât ?
 6. Position exacte de l'antenne, de la girouette et du feu de tête de mât.
-7. Bruit du tir et règles du port.
+7. Bruit d'un passage et règles du port.

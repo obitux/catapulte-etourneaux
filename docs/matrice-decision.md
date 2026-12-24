@@ -26,7 +26,7 @@ La navette à galets, l'épouvantail hissé et les dispositifs anti-pose sont é
 | Discrétion (voisins) | 2 | 4 | 4 | 4 | 2 | 2 |
 | Entretien | 2 | 2 | 4 | 4 | 5 | 3 |
 | Coût | 1 | 4 | 3 | 3 | 4 | 3 |
-| **Total sur 105** | | **63** | **80** | **75** | **88** | **56** |
+| **Total sur 105** | | 63 | **80, retenue** | 75 | 88 | 56 |
 
 ## 3. Pourquoi ces notes
 
@@ -38,14 +38,15 @@ La navette à galets, l'épouvantail hissé et les dispositifs anti-pose sont é
 
 ## 4. Ce que dit la matrice
 
-**Elle ne place pas la catapulte en tête.** Avec 63 points, elle passe derrière les cris de
-détresse (88) et la boucle motorisée (80 en rapide, 75 en lente). Avec ces notes, il faudrait un poids supérieur à 22 sur
-l'effet de surprise pour que la catapulte dépasse la boucle rapide : ajuster un peu les poids ne suffit pas.
+**La boucle rapide, retenue, est la mieux notée des solutions mécaniques** : 80 points, contre 75 pour la
+boucle lente, 63 pour la catapulte et 56 pour le secoueur. Seuls les cris de détresse font mieux (88). Ils
+restent un complément possible.
 
-La catapulte se défend autrement : si seule une très forte surprise fait fuir ces
-oiseaux, l'effet de surprise devient un **critère éliminatoire**, et les solutions plus
-douces sortent. Le fait qu'il faille secouer très fort va dans ce sens, sans le prouver.
-L'essai manuel doit trancher : voir la [décision 0001](decisions/0001-catapulte-a-sandow.md).
+Le projet était d'abord parti sur la catapulte, en pariant qu'un départ très brutal était
+indispensable. Ce pari est abandonné : voir la [décision 0002](decisions/0002-boucle-motorisee-rapide.md).
+
+L'effet de surprise reste la note la moins sûre. Il faut secouer très fort à la main pour faire partir
+ces oiseaux : rien ne prouve encore que 5 m/s suffisent. L'essai manuel doit trancher.
 
 ## 5. Importance de chaque sous-domaine
 
@@ -53,8 +54,8 @@ Classement repris du Domain-Driven Design, pour savoir où mettre l'effort.
 
 | Sous-domaine | Type | Complexité | Choix |
 |---|---|---|---|
-| Tir et réarmement | **cœur** | forte | concevoir nous-mêmes, prototyper d'abord |
-| Pilotage (quand tirer) | support | moyenne | faire simple, sur mesure |
+| Boucle et passages | **cœur** | forte | concevoir nous-mêmes, prototyper d'abord |
+| Pilotage (quand partir) | support | moyenne | faire simple, sur mesure |
 | Sécurité | support | moyenne | sur mesure, jamais optionnel |
 | Détection des oiseaux | support | forte | à choisir parmi les [pistes](domaine.md#pistes-de-détection) |
-| Alimentation 12 V, treuil, actionneur | générique | faible | acheter du standard |
+| Alimentation 12 V, moteur | générique | faible | acheter du standard |
