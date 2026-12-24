@@ -1,125 +1,122 @@
-# Spécification du système, version 1
+# Spécification du système, version 2
 
-- **Date** : 23 décembre 2026
+- **Date** : 24 décembre 2026
 - **Statut** : proposition, à valider par Kevin
-- **Base** : [décision 0001](decisions/0001-catapulte-a-sandow.md), vocabulaire et règles du
+- **Base** : [décision 0002](decisions/0002-boucle-motorisee-rapide.md), vocabulaire et règles du
   [modèle du domaine](domaine.md)
+- **Remplace** : la [version 1](https://github.com/obitux/catapulte-etourneaux/blob/b1ca9fd/docs/specification.md), écrite pour la catapulte
 
 > **Rien n'est mesuré.** Les cotes viennent de fiches du Melody et les performances d'un calcul.
 > Les choix marqués **(proposé)** ont été faits en rédigeant et restent à confirmer.
 
 ## 1. En bref
 
-Un épouvantail de 350 g part du bas du pataras et monte de 11 m en une seconde environ, tiré par
-un sandow. Un treuil le ramène et le réarme en 2 min 30.
+Un épouvantail de 350 g est fixé à un bout sans fin. Un moteur sur le pont le fait monter de 11 m le long du
+pataras en moins de 3 secondes, puis redescendre, autant de fois qu'il le faut.
 
 ![Vue d'ensemble à l'échelle](schemas/vue-ensemble.svg)
 
 | Grandeur | Valeur retenue |
 |---|---|
 | Course | 11,2 m |
-| Sandow | 5 mm, 6,1 m au repos, 12,2 m tendu |
-| Tension au verrou | 20 à 33 N (2 à 3,4 kg) |
-| Vitesse maximale | 10 à 15 m/s |
-| Énergie stockée | 61 à 101 J |
-| Temps de réarmement | ≈ 2 min 30 |
-| Alimentation | 12 V du bord, moins de 4 Ah par jour |
-| Budget | ≈ 50 € pour l'essai manuel, ≈ 920 € au total, hors détection ([détail](liste-achats.md)) |
+| Vitesse | 5 m/s |
+| Montée | 2,7 s, dont les 3 premiers mètres en 0,85 s |
+| Boucle | 27,7 m de bout de 3 mm, tendue à 30 N par brin |
+| Effort sur le bout | 5,5 N en croisière, 13,5 N au démarrage |
+| Moteur | 12 V, 150 W, poulie de 40 mm sans réducteur |
+| Alimentation | 12 V du bord, moins de 3 Ah par jour |
+| Budget | ≈ 65 € pour l'essai manuel, ≈ 665 € au total, hors détection ([détail](liste-achats.md)) |
 
 **Trois points à retenir :**
 
-1. **Le sandow doit faire 5 mm.** Les 3 à 4 mm envisagés ne donnent que 7 à 20 N, et
-   l'épouvantail s'arrêterait en route.
-2. **Le mou est la partie la plus incertaine.** Un treuil ne sait pas pousser un bout : il faut un
-   extracteur, à essayer sur table avant le bateau.
-3. **Un oiseau posé sur le pataras peut être touché.** Le nez en mousse réduit le choc sans
-   supprimer le risque.
+1. **On ne sait pas si 5 m/s suffisent à faire fuir ces oiseaux.** C'est la seule question de l'essai manuel.
+2. **Le bout mouillé peut patiner.** La limite calculée est de 18 N, pour 13,5 N nécessaires : la marge est faible.
+3. **Les deux brins filent en sens inverse, à 3 cm l'un de l'autre.** Un anneau sur l'épouvantail les empêche de
+   s'emmêler ; c'est à vérifier avec du vent.
 
 ## 2. Périmètre
 
-**Inclus** : le mécanisme, le poste bas, la commande, la sécurité, le raccordement à la détection.
+**Inclus** : la boucle, le poste bas, la commande, la sécurité, le raccordement à la détection.
 
-**Exclus** : la détection elle-même ([pistes](domaine.md#pistes-de-détection)), les cris de détresse, l'usage en navigation, la boucle
-motorisée (solution de repli).
+**Exclus** : la détection elle-même ([pistes](domaine.md#pistes-de-détection)), les cris de détresse, l'usage en
+navigation, la catapulte.
 
 ### Étapes
 
 | Étape | Contenu | On passe à la suite si |
 |---|---|---|
-| **A. Essai manuel** | matériel minimum : nœud largable, tir à la ficelle, réarmement à la main | les critères de la décision 0001 sont remplis |
-| **B. Motorisation** | poste bas, treuil, verrou commandé, bouton | 50 cycles sur table puis 20 à bord, sans intervention |
+| **A. Essai manuel** | A1 à la main avec la drisse, puis A2 avec la boucle et une visseuse | les critères de la décision 0002 sont remplis |
+| **B. Motorisation** | poste bas, moteur, bouton | 50 passages à vitesse réduite puis 50 à 5 m/s, sans intervention |
 | **C. Automatisation** | détection, vent, présence à bord | deux semaines de marche surveillée |
 
 L'essai A doit se faire **cet hiver, tant que les étourneaux sont là**.
 
 ### Montage de l'étape A
 
-Une seule question : **les oiseaux fuient-ils, haubans compris ?** Le poste bas de la
-[partie 6](#6-mécanique) n'est donc pas construit, et rien n'est acheté pour la suite.
+Une seule question : **les oiseaux fuient-ils, haubans compris ?** Aucun moteur n'est acheté.
 
-| Fonction | Étape A | Étape B |
-|---|---|---|
-| Verrou | boucle de l'épouvantail retenue à 1,5 m par un bout frappé sur la cadène, avec un nœud largable | loquet inox sur platine |
-| Tir | ficelle de 5 m, tirée depuis la descente | servo |
-| Sécurité | second bout, de la cadène à la boucle de l'épouvantail | goupille |
-| Réarmement | à la main, 2 à 3,4 kg à tirer | treuil |
-| Mou | rangé à la main dans un seau | extracteur |
-| Arrêt en haut | bout de rappel frappé sur la cadène par une boucle de 50 cm en sandow de 5 mm, puis tampon | danseur, puis tampon |
-| Chariot haut | mousqueton, boucle de cordage et tampon de mousse | anneau et émerillon inox |
+**A1. À la main, avec la drisse (≈ 15 €)**
 
-**Pour chaque tir**
+1. Accrocher l'épouvantail au pataras par ses deux mousquetons.
+2. Frapper la drisse libre en haut de l'épouvantail et un bout de rappel en bas.
+3. Faire une marque sur la drisse pour s'arrêter 1,8 m sous le haut du pataras.
+4. Attendre que les oiseaux se posent, puis hisser le plus vite possible.
+5. Redescendre avec le bout de rappel, et recommencer.
 
-1. Tirer le bout de rappel jusqu'à ce que l'épouvantail arrive à la retenue.
-2. Attacher le bout de sécurité, puis faire le nœud largable.
-3. Ranger le mou dans le seau, sans boucle qui traîne. Ne rien garder autour de la main ou du pied.
-4. Dégager la zone, puis retirer la sécurité en restant sur le côté, jamais au-dessus de l'épouvantail.
-5. Reculer jusqu'à la descente, se cacher et attendre les oiseaux.
-6. Tirer la ficelle.
+À la main, on atteint sans doute 2 m/s environ. **Si les oiseaux partent, c'est déjà gagné** : la boucle à 5 m/s devrait
+faire au moins aussi bien. **S'ils restent, on ne conclut rien** et on passe à A2.
 
-Se cacher compte : si les oiseaux partent parce qu'ils voient quelqu'un, l'essai ne prouve rien.
-Quelqu'un reste à bord tant que le système est armé, 2 h au plus. Pour désarmer sans tirer :
-sécurité attachée, reprendre le mou, tenir la charge au bout de rappel, défaire le nœud puis la
-sécurité, et laisser remonter doucement.
+**A2. À la vraie vitesse, avec une visseuse (≈ 50 € de plus)**
 
-**Test témoin, sans sandow.** L'épouvantail est accroché directement à la drisse et hissé à la main,
-le plus vite possible, le bout de rappel servant à le redescendre. S'il fait fuir les oiseaux aussi bien
-que la catapulte, la boucle motorisée suffit. S'il échoue, cela n'écarte que la boucle lente : à la
-main, on n'atteint pas les 5 m/s de la boucle rapide.
+1. Passer le bout de 3 mm dans la poulie haute, la hisser avec la drisse, mousqueton sur le pataras.
+2. Attacher la visseuse à la cadène, poulie de 70 mm dans le mandrin. Passer le bout dans sa gorge et nouer la boucle.
+3. Attacher l'épouvantail à un brin et passer l'autre dans son anneau.
+4. Tendre avec la drisse, juste assez pour que le bout ne patine pas.
+5. Faire dix passages lents, en première vitesse, sans oiseaux.
+6. Passer en deuxième vitesse. **Relâcher la gâchette aux deux tiers de la montée** : la main réagit en
+   0,3 s environ, soit 1,5 m à cette vitesse.
+7. Inverser le sens pour redescendre, doucement.
+
+Une visseuse courante donne 1 400 à 1 900 tr/min en deuxième vitesse, soit 5 à 7 m/s avec cette poulie. Commencer avec
+la gâchette à moitié.
+
+**Se faire oublier compte.** Si les oiseaux partent parce qu'ils voient quelqu'un, l'essai ne prouve rien. Pour A1, attendre
+sans bouger qu'ils se reposent. Pour A2, on peut aussi tirer la gâchette depuis la descente, avec une ficelle.
+
+**Précautions** : cheveux attachés, pas de gants ni de manches larges près de la poulie, personne d'autre à moins de 1 m du
+pataras, visseuse débranchée de sa batterie dès qu'on touche au bout.
 
 ## 3. Hypothèses à vérifier à bord
 
 | N° | Hypothèse | Comment vérifier | Si c'est faux |
 |---|---|---|---|
-| H1 | pataras de 15,1 m, pied à 5,2 m du mât : **valeur retenue par Kevin** | à l'installation, tension au seau d'eau ou au peson | régler la hauteur du chariot haut avec la drisse |
+| H1 | pataras de 15,1 m, pied à 5,2 m du mât : **valeur retenue par Kevin** | bout témoin hissé avec la drisse | recouper ou rallonger la boucle, refaire le calcul |
 | H2 | câble de 6 à 7 mm | pied à coulisse | changer de mousquetons |
 | H3 | **pataras d'une seule pièce** : ni patte d'oie, ni isolateur, ni antenne | jumelles | **bloquant** : course réduite ou autre guide |
 | H4 | une drisse libre sort près du pataras en tête de mât | hisser un poids témoin | utiliser la balancine |
-| H5 | rien ne dépasse à moins de 1 m du haut du pataras | photo au zoom | abaisser la butée |
+| H5 | rien ne dépasse à moins de 1 m du haut du pataras | photo au zoom | abaisser la poulie haute |
 | H6 | bôme, taud et panneaux n'approchent pas le pataras de moins de 0,6 m | mètre | réduire ou réorienter l'épouvantail |
-| H7 | le ridoir ou le tendeur du pataras finit sous 1,2 m | mètre | remonter le verrou |
+| H7 | le ridoir ou le tendeur du pataras finit sous 1,2 m | mètre | remonter la position d'attente |
 
 La hauteur du mât (cote I, 14,17 m) et la cote J (4,51 m) viennent de
 [Wikipedia](https://en.wikipedia.org/wiki/Melody_34) et concordent avec
 [boat-specs](https://www.boat-specs.com/jeanneau/melody-deep-draft) (14,15 m et 4,5 m). Aucune source ne
 donne la longueur du pataras : 15,1 m est calculé en plaçant son pied à 5,2 m du mât.
 
-Un écart de quelques dizaines de centimètres se rattrape sans recouper le sandow. Pataras plus long : on
-hisse le chariot moins haut. Plus court : le sandow est un peu moins tendu (92 % au lieu de 100 % pour 14,6 m).
-
 ## 4. Exigences
 
 | N° | Exigence | Vérification |
 |---|---|---|
-| E1 | L'épouvantail parcourt au moins 8,5 m, dont 3 m en moins de 0,6 s | vidéo au ralenti, repères sur le pataras |
-| E2 | Il s'arrête à 1 m au moins sous le chariot haut | 10 tirs, sandow neuf |
-| E3 | Le réarmement est automatique et dure moins de 3 min | chronomètre, 20 cycles |
+| E1 | L'épouvantail monte d'au moins 10 m, dont les 3 premiers en 1 s au plus | vidéo au ralenti, repères sur le pataras |
+| E2 | Il s'arrête à 0,5 m au moins sous la poulie haute | 20 passages, bout sec puis mouillé |
+| E3 | Un nouveau passage peut partir moins de 10 s après le précédent | chronomètre |
 | E4 | Rien d'électrique au-dessus du poste bas | inspection |
 | E5 | Installation et dépose sans monter au mât, en moins de 15 min | essai chronométré |
-| E6 | Aucun effort de plus de 150 N sur le pataras | fusible et limite de courant, peson |
-| E7 | Une coupure de courant ne provoque aucun tir | couper le 12 V à chaque état |
+| E6 | Le bout patine avant que l'effort dépasse 50 N | peson, épouvantail bloqué à la main, vitesse réduite |
+| E7 | Une coupure de courant arrête tout, et rien ne repart seul à pleine vitesse | couper le 12 V à chaque état |
 | E8 | Toutes les [règles de sécurité](domaine.md#règles-à-ne-jamais-enfreindre) sont respectées | essai de chaque règle, une par une |
 | E9 | Le système fonctionne au bouton, sans la détection | essai Wi-Fi coupé |
-| E10 | Aucun oiseau touché | vidéo des 30 premiers tirs avec oiseaux |
+| E10 | Aucun oiseau blessé | vidéo des 30 premiers passages avec oiseaux |
 | E11 | Le poste bas résiste à la pluie et aux embruns | jet d'eau, puis ouverture du coffret |
 
 ## 5. Dimensionnement
@@ -131,146 +128,140 @@ cotes mesurées :
 python3 outils/dimensionnement.py --pataras 14.6
 ```
 
-Il compte 20 % de pertes dans le sandow, 1 N de frottement et la traînée de l'air. Il ignore le vent et
-le frottement du bout de rappel dans les poulies.
+Il compte 2 N de frottement, la traînée de l'air et une accélération de 10 m/s². Il ignore le vent.
 
-### Choix du sandow
+### Vitesse
 
-Forces à 100 % d'allongement tirées de la fiche Marlow MA-DA-014. Le fabricant donne une
-fourchette large, d'où deux lignes par diamètre.
+| Vitesse | 3 m en | Montée | Effort maximal | Puissance maximale | Énergie de l'épouvantail |
+|---|---|---|---|---|---|
+| 2 m/s | 1,60 s | 5,8 s | 13,2 N | 26 W | 0,7 J |
+| 3,5 m/s | 1,03 s | 3,5 s | 13,3 N | 47 W | 2,1 J |
+| **5 m/s** | 0,85 s | 2,7 s | 13,5 N | 67 W | 4,4 J |
 
-| Sandow | Tension | Énergie | Vitesse max | Résultat |
-|---|---|---|---|---|
-| 1 × 4 mm | 13 N | 40 J | 6,7 m/s | s'arrête à 6,4 m |
-| | 20 N | 61 J | 10,5 m/s | s'arrête à 9,0 m |
-| **1 × 5 mm** | 20 N | 61 J | 10,1 m/s | s'arrête à 8,7 m |
-| | 33 N | 101 J | 15,0 m/s | butée en 1,1 s, à 6,1 m/s |
-| 2 × 4 mm | 26 N | 79 J | 12,4 m/s | s'arrête à 10,5 m |
-| | 40 N | 122 J | 16,9 m/s | butée en 0,9 s, à 9,0 m/s |
+![Montée calculée](schemas/profil-passage.svg)
 
-![Tir simulé](schemas/profil-tir.svg)
+L'effort dépend surtout de l'accélération : aller plus vite demande un moteur plus puissant, pas plus de force.
 
-**Retenu : 1 × 5 mm.** S'il est trop faible au peson, passer à 2 × 4 mm. Ne pas dépasser 100 %
-d'allongement, la valeur nominale du fabricant.
-
-### Treuil
+### Moteur
 
 | Grandeur | Calcul | Valeur |
 |---|---|---|
-| Couple utile, sandow à 33 N | (33 − 3,2 + 1) N × 31 mm | 0,95 N·m, soit 9,7 kgf·cm |
-| Couple conseillé du moteur | fiche NFP, 1280, 212:1 | 10 kgf·cm (30 en pointe) |
-| Descente du repos au verrou | 5,5 m à 0,09 m/s | ≈ 60 s |
-| Don du mou | 11,2 m à 0,12 m/s | ≈ 90 s |
+| Régime | 5 m/s sur une poulie de 40 mm | 2 390 tr/min |
+| Couple maximal | 13,5 N × 20 mm | 0,27 N·m |
+| Couple nominal d'un 150 W à 2 750 tr/min | puissance ÷ vitesse de rotation | ≈ 0,52 N·m |
+| Courant | rendement supposé de 65 % | 3,5 A en croisière, 8,6 A au démarrage |
 
-Le moteur est juste au couple conseillé, mais seulement en fin de descente. La marge se vérifie sur
-table, frottement des poulies compris.
+La force ne manque pas. La marge de vitesse est plus mince, environ 15 %, et la tension baisse au démarrage : à vérifier
+sur table, avec une batterie à moitié chargée.
 
-### Arrêt en haut
+### Adhérence du bout
 
-Il reste environ 7 J à absorber, jusqu'à 14 J avec 2 × 4 mm ou si l'air freine moins que prévu. Une boucle de sandow de 8 mm, sur 30 cm
-de course de poulie, absorbe ces 14 J : le bout file alors de 0,6 m de plus, moins que la garde de 1 m.
+Le bout fait un demi-tour sur la poulie motrice. Avec 30 N par brin, il patine au-delà de :
+
+| État | Frottement supposé | Limite | Besoin |
+|---|---|---|---|
+| Sec, gorge caoutchoutée | 0,4 | 33 N | 13,5 N |
+| Mouillé | 0,2 | 18 N | 13,5 N |
+
+Ce patinage est aussi une protection : il limite l'effort si l'épouvantail se coince. S'il patine trop sous la pluie, démarrer
+plus doucement avant de tendre davantage. La drisse porte 60 N, soit environ 6 kg.
 
 ## 6. Mécanique
 
-### Épouvantail et chariot haut
+### Épouvantail et poulie haute
 
-![Chariot haut et épouvantail](schemas/epouvantail.svg)
+![Poulie haute et épouvantail](schemas/epouvantail.svg)
 
 | Élément | Spécification |
 |---|---|
 | Épouvantail | triangle de tissu sombre de 0,5 m sur jonc de fibre, rubans légers, **350 g au plus** tout compris |
 | Guidage | deux mousquetons de foc en **bronze**, plus tendre que l'inox : c'est le mousqueton qui s'use, pas le pataras **(proposé)** |
+| Attache | nœuds sur le brin porteur, en haut et en bas de l'épouvantail |
+| Anneau | sur le côté de l'épouvantail, laisse filer le brin libre sans qu'il s'emmêle **(proposé)** |
 | Nez | mousse souple, 5 cm au moins, devant le premier mousqueton |
-| Étrier | rond inox de 5 mm, seule pièce saisie par le verrou |
-| Fusible | brin de nylon d'environ 120 N entre l'épouvantail et le bout de rappel |
-| Chariot haut | anneau inox, mousqueton, émerillon et tampon de mousse, hissé par la drisse porteuse |
-
-Le tampon du chariot haut est la deuxième butée, si le fusible ou le bout de rappel casse.
+| Poulie haute | réa de 29 mm, hissée par la drisse porteuse, mousqueton sur le pataras contre la vrille |
+| Tampon | mousse sous la poulie haute, butée de secours |
 
 ### Poste bas
 
-À partir de l'étape B. L'étape A s'en passe : voir son [montage](#montage-de-létape-a).
+À partir de l'étape B.
 
 ![Poste bas](schemas/poste-bas.svg)
 
 | Élément | Spécification |
 |---|---|
-| Platine | PEHD 10 mm, centrée sur le pataras par des demi-colliers souples. L'effort passe par une **retenue vers la cadène**, pas par serrage du câble |
-| Verrou | loquet rotatif inox : se ferme seul sur l'étrier, tenu fermé par ressort, tenue d'au moins 300 N, fermeture sous 50 N |
-| Commande du verrou | servo dans le coffret, câble sous gaine jusqu'au levier |
-| Goupille | bille inox, bloque le levier, flamme rouge « RETIRER AVANT TIR » |
-| Bout de rappel | Dyneema gainée de 2 mm, 20 m |
-| Danseur | poulie retenue par la boucle de sandow de 8 mm. Il amortit l'arrêt et indique si le bout est tendu |
-| Tambour | Ø 62 mm × 80 mm, deux couches au plus, vis sans fin autobloquante |
-| Seau | reçoit 11,2 m de bout, fond percé |
+| Poulie motrice | Ø 40 mm, gorge en V garnie de caoutchouc, montée sur l'axe du moteur |
+| Moteur | à balais, 12 V, 150 W, 2 750 tr/min, sans réducteur : on peut le faire tourner à la main **(proposé)** |
+| Tendeur | sandow de 8 mm entre la platine et la cadène, tient la boucle à 30 N par brin |
+| Platine | PEHD 10 mm, porte le moteur, sans serrer le pataras |
+| Capot | couvre la poulie, contact qui coupe le moteur à l'ouverture |
+| Contact bas | confirme la position d'attente et remet le compteur à zéro à chaque passage |
+| Bout | polyester tressé de 3 mm, gaine non glissante, jonction épissée ou cousue |
 
-**Extracteur (proposé).** Deux galets pincent le bout. En don de mou, une courroie les entraîne 20 % plus
-vite que le tambour : ils gardent le bout tendu sur le tambour et le poussent vers le seau. À la
-rentrée, une roue libre les laisse tourner sans effort. **C'est la première pièce à prototyper.** Si elle
-échoue, essayer un tambour débrayable avant de passer à la boucle motorisée.
+La jonction du bout doit rester entre l'épouvantail et le haut du brin libre, à un endroit qui ne passe sur aucune poulie :
+la placer au niveau de l'attache de l'épouvantail.
 
 ## 7. Électricité et commande
 
 ```mermaid
 flowchart LR
-  B[12 V du bord] --> F[Fusible 7,5 A]
+  B[12 V du bord] --> F[Fusible 15 A]
   F --> R[Relais de puissance]
   F --> C[Convertisseur 5 V]
   C --> E[ESP32]
-  AU[Arrêt d'urgence] -->|coupe la bobine| R
-  R --> H[Pont en H] --> M[Moteur du treuil]
-  R --> V6[Convertisseur 6 V] --> S[Servo du verrou]
+  AU[Arrêt d'urgence et capot] -->|coupent la bobine| R
+  R --> H[Pont en H] --> M[Moteur]
   E --> H
-  E --> S
-  M -->|encodeur, courant| E
-  K[Contacts : verrou, goupille, danseur] --> E
+  M -->|vitesse, courant| E
+  K[Contact de position basse] --> E
   X[Bouton, vent, descente] --> E
   E --> L[Voyant et buzzer]
 ```
 
-- L'arrêt d'urgence coupe le moteur **et** le servo par câblage, sans passer par le programme.
-- Un contact débranché se lit comme « tir interdit ».
-- Consommation estimée : 2 Ah par jour en veille, plus 1,3 Ah pour 20 cycles.
+- L'arrêt d'urgence et le capot coupent le moteur par câblage, sans passer par le programme.
+- Un contact débranché se lit comme « départ interdit ».
+- Consommation estimée : 2 Ah par jour en veille, plus environ 0,5 Ah pour 20 salves.
 
-### Cycle
+### Passage
 
-Les états sont ceux du [modèle du domaine](domaine.md#états). Trois précisions :
+Les états sont ceux du [modèle du domaine](domaine.md#états).
 
 | Moment | Action | Fin de l'action |
 |---|---|---|
-| Retour | le treuil tire, courant surveillé | contact du verrou fermé ; défaut après 100 s ou 2,5 A |
-| Don du mou | le treuil déroule 11,2 m, compté à l'encodeur | longueur atteinte **et** danseur relâché |
-| Après le tir | attendre 5 s, puis **reprendre le mou (proposé)**, pour ne pas laisser le bout battre au vent | danseur tendu |
+| Montée | accélérer, puis tenir 5 m/s | freinage à partir de 9,9 m, arrêt à 11,2 m |
+| Descente | même profil, puis 0,5 m/s sur le dernier mètre | contact bas ; défaut après 8 s |
+| Patinage | comparer la distance comptée et le contact bas | plus de 0,5 m d'écart : vitesse réduite ; plus de 1 m : défaut |
+| Mise sous tension | retour lent, 0,5 m/s | contact bas ; défaut après 30 s |
 
-### Quand tirer
+À la montée, un patinage laisse l'épouvantail plus bas que prévu : il ne peut pas pousser l'épouvantail au-delà de l'arrêt haut.
+
+### Quand partir
 
 ```mermaid
 sequenceDiagram
   participant D as Détection (à choisir)
   participant P as Pilotage (ESP32)
-  participant T as Tir et réarmement
-  Note over T: Armé
+  participant B as Boucle
+  Note over B: Attente
   D->>P: arrivee
-  P->>T: tirer
-  T->>T: réarmement, 2 min 30
+  P->>B: salve de 2 passages, environ 15 s
+  Note over P: attendre 30 s
   alt départ reçu
     D->>P: depart
     Note over P: fin de la visite
   else toujours là
-    P->>T: tirer à nouveau (3 tirs au plus)
+    P->>B: nouvelle salve (3 au plus)
   end
 ```
 
-Le réarmement dure 150 s. La détection doit annoncer un départ en moins de temps que cela, pour qu'on sache
-au moment de retirer si les oiseaux sont partis.
-
 | Réglage (proposé) | Valeur |
 |---|---|
-| Tirs par visite | 3 |
-| Tirs par jour | 20 |
+| Passages par salve | 1 à 3, tirés au hasard contre l'accoutumance |
+| Salves par visite | 3 |
+| Salves par jour | 20 |
 | Plage horaire | du lever au coucher du soleil |
-| Vent maximal, mesuré au pont | 8 m/s, puis désarmement |
-| Durée armée continue | 2 h, puis désarmement et réarmement |
+| Vent maximal, mesuré au pont | 8 m/s |
+| Avertissement avant un départ | bip et voyant pendant 1 s |
 
 ### Raccordement
 
@@ -280,26 +271,26 @@ peut donc s'y brancher : il lui suffit d'envoyer une requête à l'arrivée et u
 | Appel | Rôle |
 |---|---|
 | `POST /evenement` | arrivée ou départ |
-| `POST /armer`, `/tirer`, `/desarmer` | commandes manuelles, soumises aux mêmes sécurités |
-| `GET /etat` | état, défaut, nombre de tirs, vent |
+| `POST /lancer`, `/arreter` | commandes manuelles, soumises aux mêmes sécurités |
+| `GET /etat` | état, défaut, nombre de passages, vent |
 
-Sans réseau, aucun événement n'arrive : le système ne tire plus, et désarme à la fin de la durée armée.
+Sans réseau, aucun événement n'arrive : l'épouvantail reste en attente.
 
 ## 8. Sécurité
 
 | Risque | Gravité | Réduction | Ce qui reste |
 |---|---|---|---|
-| Personne touchée au départ | forte | verrou à 1,5 m, zone de 1 m dégagée, goupille, voyant, tir bloqué si la descente est ouverte | quelqu'un monte à bord pendant que le système est armé : affichette au portillon |
-| Fouet du sandow s'il casse | moyenne | gaine contrôlée chaque semaine, 100 % d'allongement au plus, lunettes pendant les essais | rupture sans signe avant-coureur |
-| **Oiseau percuté** | forte | nez en mousse, masse de 350 g au plus, vidéo des premiers tirs | **possible**, risque accepté par Kevin : 3 m sont franchis en 0,36 à 0,5 s |
-| Doigts pris au treuil ou au verrou | moyenne | capot, limite de courant, arrêt d'urgence à portée | faible |
-| Choc en tête de mât | moyenne | bout de rappel, danseur, puis tampon | faible |
-| Bout pris dans une hélice ou le gréement voisin | moyenne | reprise du mou, seau, vent limité | rafale pendant un tir |
-| Usure du pataras | forte | mousquetons bronze, inspection du câble tous les 50 tirs | à surveiller |
+| Doigts, cheveux ou cordon pris dans la poulie | moyenne | capot à contact, effort limité par le patinage, arrêt d'urgence à portée | essai A2, sans capot |
+| Personne touchée par l'épouvantail | faible à moyenne | attente à 1,5 m, nez en mousse, 4,4 J à pleine vitesse, bip avant le départ, blocage si la descente est ouverte | quelqu'un monte à bord : affichette au portillon |
+| **Oiseau percuté** | forte | nez en mousse, 350 g au plus, vidéo des premiers passages | **possible**, risque accepté par Kevin |
+| Choc en tête de mât | moyenne | arrêt compté, remise à zéro en bas, garde de 1 m, tampon | faible |
+| Brins emmêlés | moyenne | anneau, mousqueton anti-vrille, vent limité, arrêt sur effort | à surveiller |
+| Rupture du bout | moyenne | contrôle chaque semaine, zone dégagée sous l'épouvantail | 350 g tombent le long du pataras |
+| Usure du pataras | forte | mousquetons bronze, inspection du câble tous les 200 passages | à surveiller : bien plus de passages qu'avec la catapulte |
 | Oubli avant de naviguer | forte | flamme rouge, dépose dans la liste d'appareillage | erreur humaine |
 
-**Arrêter tout de suite** si un oiseau est touché, si un brin du pataras est marqué, ou si le verrou
-s'ouvre sans commande.
+**Arrêter tout de suite** si un oiseau est touché, si un brin du pataras est marqué, ou si le moteur démarre
+sans commande.
 
 **À demander à la capitainerie** avant l'étape C : l'accord pour un dispositif mobile automatique et
 le bruit admis. Aucune règle propre aux ports n'a été trouvée. D'autres espèces, dont des espèces
@@ -307,56 +298,60 @@ protégées, peuvent aussi se poser là.
 
 ## 9. Installation et dépose
 
-Procédure du système motorisé, à partir de l'étape B. Pour l'étape A, seuls les points 3 et 4 s'appliquent,
-bout de rappel frappé sur la cadène ; la suite est dans le [montage](#montage-de-létape-a).
+Procédure du système motorisé, à partir de l'étape B. Pour l'étape A, voir son [montage](#montage-de-létape-a).
 
 **Installer**
 
-1. Goupille en place, 12 V coupé.
-2. Fixer la platine sur le pataras et tendre sa retenue vers la cadène.
-3. Accrocher le chariot haut, le sandow puis l'épouvantail au pataras, bout de rappel attaché.
-4. Hisser le chariot avec la drisse, jusqu'à 0,8 m du haut du pataras (repère sur la drisse).
-5. Tirer l'épouvantail au verrou et vérifier la tension au peson.
-6. Donner le mou, dégager la zone, retirer la goupille.
+1. 12 V coupé, arrêt d'urgence enfoncé.
+2. Accrocher la poulie haute et l'épouvantail au pataras, boucle déjà en place.
+3. Hisser la poulie avec la drisse, jusqu'à 0,8 m du haut du pataras (repère sur la drisse).
+4. Passer le bout sur la poulie motrice, accrocher le tendeur à la cadène, refermer le capot.
+5. Vérifier la tension au peson : 30 N par brin.
+6. Dégager la zone, remettre le 12 V, laisser faire le retour lent, puis un passage à vitesse réduite.
 
-**Déposer** : goupille, désarmer, reprendre le mou, amener la drisse. Le bout de rappel ramène tout en
-bas, sans monter au mât.
+**Déposer** : couper le 12 V, décrocher le tendeur, amener la drisse. Tout redescend sans monter au mât.
 
 ## 10. Plan d'essais
 
 | Ordre | Étape | Essai | Critère |
 |---|---|---|---|
-| 1 | A | Seau d'eau pendu à 1 m de sandow, rempli litre par litre jusqu'à doubler sa longueur (1 L = 1 kg) | 2 à 3,4 kg, seau compris |
-| 2 | A | Nœud largable : 20 largages à la ficelle sous un seau de 4 kg, dont un après 2 h d'attente | aucun raté, aucun glissement |
-| 3 | A | Témoin, avec oiseaux : 5 montées à la main à la drisse | noter combien partent, et d'où |
-| 4 | A | À bord, sans oiseaux : tirs à 50, 75 puis 100 % d'allongement | E1, E2, rien ne coince |
-| 5 | A | **À bord, avec oiseaux : 10 tirs sur plusieurs jours**, en refaisant le témoin certains jours | critères de la décision 0001, E10 |
-| 6 | B | Peson : perte de tension après 2 h puis 8 h tendu | moins de 20 % |
-| 7 | B | Verrou : 50 ouvertures sous 40 N, puis charge de 300 N | aucun raté, aucune ouverture seule |
-| 8 | B | Extracteur sur table : 50 dons de mou, bout sec puis mouillé | aucun emmêlement |
-| 9 | B | Cycle motorisé, puis chaque règle de sécurité | E3, E7, E8 |
-| 10 | C | Marche automatique surveillée, deux semaines | 95 % de cycles réussis |
+| 1 | A1 | À bord, sans oiseaux : 5 montées à la main | rien ne coince, rien ne touche en tête de mât |
+| 2 | A1 | **Avec oiseaux : 10 montées à la main sur plusieurs jours** | noter combien partent, et d'où |
+| 3 | A2 | Visseuse, sans oiseaux : 10 passages lents, puis 10 rapides | vitesse d'au moins 4,5 m/s, aucun emmêlement |
+| 4 | A2 | **Avec oiseaux : 10 passages rapides sur plusieurs jours** | critères de la décision 0002, E10 |
+| 5 | B | Sur table : régime, courant, tension de batterie | 5 m/s tenus sous 11,5 V |
+| 6 | B | Adhérence, bout sec puis mouillé, au peson | au moins 15 N mouillé, E6 |
+| 7 | B | À bord : 50 passages à 2 m/s, puis 50 à 5 m/s | E1, E2, E3, aucune intervention |
+| 8 | B | Chaque règle de sécurité, une par une | E7, E8 |
+| 9 | C | Marche automatique surveillée, deux semaines | 95 % de salves réussies |
 
-À noter pour chaque tir avec oiseaux : heure, vent, nombre d'oiseaux par zone (tête de mât, pataras,
+À noter pour chaque passage avec oiseaux : heure, vent, vitesse, nombre d'oiseaux par zone (tête de mât, pataras,
 haubans), combien partent, délai de retour. C'est ce qui dira s'ils s'habituent.
 
-**Kevin décide au vu de l'essai 5 si on achète la suite.**
+Si l'essai 2 réussit pleinement, l'étape A2 devient facultative. **Kevin décide au vu des essais 2 et 4 si on achète la suite.**
 
 ## 11. Décisions de Kevin
 
-**Prises le 23 décembre 2026**
+**Prises le 24 décembre 2026**
 
+- La boucle motorisée rapide remplace la catapulte.
+
+**Prises le 23 décembre 2026, toujours valables**
+
+- La première étape se fait sans moteur, avec un minimum de matériel et de coût.
 - Le risque de toucher un oiseau posé sur le pataras est accepté. Le nez en mousse et la vidéo des
-  premiers tirs restent obligatoires.
-- Le système peut tirer quand quelqu'un est à bord, si la descente est fermée.
+  premiers passages restent obligatoires.
+- Le système peut fonctionner quand quelqu'un est à bord, si la descente est fermée.
 - La longueur de 15,1 m sert de base pour le pataras.
 
 **Reportée après l'essai manuel** : la durée sans oiseaux qui justifie de motoriser. Kevin en jugera
-d'après les délais de retour notés à l'essai 5. Aucun seuil n'est fixé d'avance.
+d'après les délais de retour notés aux essais 2 et 4. Aucun seuil n'est fixé d'avance.
 
 ## Sources
 
-- Sandow : fiche Marlow MA-DA-014, « Standard shockcord polyester covered ».
-- Moteur : [NFP-5840-31ZY-EN](https://microdcmotors.com/product/12v-24v-high-torque-low-speed-dc-motor-with-encoder-self-locking-model-nfp-5840-31zy-en).
 - Bateau : [Wikipedia](https://en.wikipedia.org/wiki/Melody_34), [boat-specs](https://www.boat-specs.com/jeanneau/melody-deep-draft).
+- Vitesse des visseuses : [Bosch PSB 18V-60](https://www.bosch-diy.com/fr/fr/p/psb18v-60-06039d7303) (1 900 tr/min),
+  [Makita HP488D](https://www.castorama.fr/mkp/perceuse-visseuse-percussion-18-v-42-nm-2-batteries-18v-2ah-bl1820g-chargeur-74-pi-ces-hp488daex1/0088381734912_CAFR.prd) (1 400 tr/min),
+  vues dans des résultats de recherche.
+- Moteur : aucune fiche 12 V trouvée. Le couple est calculé à partir de la puissance et du régime.
 - Prix : liens dans la [liste d'achats](liste-achats.md).

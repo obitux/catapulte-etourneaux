@@ -105,7 +105,7 @@ figcaption { color: var(--encre-2); font-size: .97rem; }
 @media (max-width: 52rem) {
   .ouverture, .cote-a-cote { grid-template-columns: minmax(0, 1fr); }
   .ouverture { grid-template-rows: none; }
-  /* Dessin et bouton tiennent ensemble à l'écran : le tir dure une seconde. */
+  /* Dessin et bouton tiennent ensemble à l'écran : une montée dure 3 secondes. */
   .scene { grid-area: auto; max-height: 58vh; margin-top: 1rem; }
   .commandes { margin-top: 1rem; }
   .page-doc { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-top: .5rem; }

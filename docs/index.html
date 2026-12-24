@@ -10,15 +10,16 @@ layout: null
 
 <section class="ouverture">
   <div class="propos">
-    <h1>Une catapulte pour chasser les étourneaux d'un voilier</h1>
-    <p class="chapo">Un élastique lance un épouvantail le long du pataras, le câble qui relie le haut du mât
-    à l'arrière du bateau. Il monte de 11 mètres en une seconde environ, puis un treuil le ramène en bas.</p>
+    <h1>Un épouvantail à grande vitesse pour chasser les étourneaux d'un voilier</h1>
+    <p class="chapo">Un moteur posé sur le pont entraîne un bout sans fin. L'épouvantail y est attaché : il file le long du
+    pataras, le câble qui relie le haut du mât à l'arrière du bateau. Il monte de 11 mètres en moins de 3 secondes,
+    redescend et recommence.</p>
     <p class="etat"><strong>Projet en conception.</strong> Rien n'est encore construit ni testé.
     Les chiffres de cette page sont calculés, pas mesurés.</p>
   </div>
 
   <svg class="scene" viewBox="196 58 424 640" role="img" aria-labelledby="scene-titre">
-    <title id="scene-titre">Le voilier vu de côté, à l'échelle, avec l'épouvantail armé en bas du pataras</title>
+    <title id="scene-titre">Le voilier vu de côté, à l'échelle, avec l'épouvantail en attente en bas du pataras</title>
     <path d="M196 640H620" stroke="#9CC3D9" stroke-width="2"/>
     <path d="M216 594L592 600L584 640Q560 662 470 664L440 664L432 690H372L362 664Q270 656 216 594Z" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="1.5"/>
     <path d="M330 596L345 578H480L492 598Z" fill="#E3E3E3" stroke="#878787"/>
@@ -26,29 +27,29 @@ layout: null
     <path d="M400 92L238 595" stroke="#B5B5B5" stroke-width="1.5"/>
     <path d="M400 90L588 600" stroke="#878787" stroke-width="2.5"/>
     <path d="M400 90V72M394 72H410M400 84L386 70" stroke="#878787" stroke-width="1.5" fill="none"/>
-    <path id="s-sandow" d="M410 117L564 535" stroke="#7F77DD" stroke-width="3" fill="none"/>
-    <path id="s-rappel" d="M568 546Q556 580 572 588" stroke="#1D9E75" stroke-width="1.8" fill="none"/>
-    <rect x="566" y="540" width="13" height="10" fill="#EF9F27" stroke="#854F0B"/>
+    <path d="M413.8 115.6L585.6 581.6M420.3 113.2L592.1 579.2" stroke="#1D9E75" stroke-width="1.8"/>
+    <circle cx="417" cy="114.4" r="4.5" fill="#fff" stroke="#5E5E5E" stroke-width="1.5"/>
+    <circle cx="588.8" cy="580.4" r="5" fill="#D1D1D1" stroke="#5E5E5E" stroke-width="1.5"/>
     <rect x="556" y="586" width="20" height="13" fill="#D1D1D1" stroke="#5E5E5E"/>
     <path id="s-epouvantail" d="M-6.2-16.9L0 0L-38-1Z" transform="translate(568.1 546)" fill="#D85A30" stroke="#993C1D"/>
     <g class="reperes" font-size="13" fill="#5E5E5E">
-      <text x="428" y="112">tête de mât</text><text x="496" y="300">pataras</text>
-      <text x="586" y="540" text-anchor="start">verrou</text><text x="592" y="618">treuil</text>
+      <text x="430" y="112">poulie haute</text><text x="506" y="300">bout sans fin</text>
+      <text x="592" y="618">moteur</text>
     </g>
   </svg>
 
   <div class="pupitre">
     <form class="commandes" id="commandes" hidden>
-      <button type="submit" id="tirer">Tirer</button>
+      <button type="submit" id="lancer">Lancer</button>
       <fieldset>
-        <legend>Sandow de 5 mm</legend>
-        <label><input type="radio" name="sandow" value="fort" checked> fort (33 N)</label>
-        <label><input type="radio" name="sandow" value="faible"> faible (20 N)</label>
+        <legend>Vitesse</legend>
+        <label><input type="radio" name="vitesse" value="rapide" checked> 5 m/s, visée</label>
+        <label><input type="radio" name="vitesse" value="lent"> 2 m/s, à la main</label>
       </fieldset>
       <label><input type="checkbox" id="ralenti"> au ralenti, 5 fois plus lent</label>
     </form>
     <dl class="mesures" id="mesures" hidden>
-      <div><dt>Temps</dt><dd><span id="m-t">0,00</span> s</dd></div>
+      <div><dt>Temps</dt><dd><span id="m-t">0,0</span> s</dd></div>
       <div><dt>Distance</dt><dd><span id="m-x">0,0</span> m</dd></div>
       <div><dt>Vitesse</dt><dd><span id="m-v">0,0</span> m/s</dd></div>
     </dl>
@@ -69,18 +70,18 @@ layout: null
   <h2>Comment ça marche</h2>
   <div class="cote-a-cote">
     <ol class="etapes">
-      <li><strong>Armé.</strong> L'épouvantail est verrouillé en bas. Le sandow, un élastique gainé, est tendu depuis le haut du mât.</li>
-      <li><strong>Tir.</strong> Le verrou s'ouvre. Le sandow tire l'épouvantail vers le haut, guidé par le pataras.</li>
-      <li><strong>Repos.</strong> L'épouvantail retombe et pend à mi-hauteur.</li>
-      <li><strong>Retour.</strong> Le treuil le ramène au verrou, ce qui retend le sandow, puis redonne du mou au bout de rappel. Cela prend environ 2 min 30.</li>
+      <li><strong>Attente.</strong> L'épouvantail est en bas du pataras, attaché à un bout sans fin. Rien n'est sous tension forte.</li>
+      <li><strong>Montée.</strong> Le moteur entraîne le bout. L'épouvantail atteint 5 m/s en une demi-seconde.</li>
+      <li><strong>En haut.</strong> Il freine un mètre sous la poulie haute, et le moteur s'inverse.</li>
+      <li><strong>Descente.</strong> Il revient aussi vite, et peut repartir aussitôt.</li>
     </ol>
-    <figure class="defile" tabindex="0"><img src="schemas/cycle.svg" width="680" height="440" alt="Les quatre moments du cycle : armé, tir, repos, retour"></figure>
+    <figure class="defile" tabindex="0"><img src="schemas/cycle.svg" width="680" height="440" alt="Les quatre moments du cycle : attente, montée, arrêt en haut, descente"></figure>
   </div>
 </section>
 
 <section>
   <h2>Sur le bateau</h2>
-  <p>Le bateau est un Jeanneau Melody, un voilier de 34 pieds. Une drisse libre hisse le haut du sandow : tout s'installe
+  <p>Le bateau est un Jeanneau Melody, un voilier de 34 pieds. Une drisse libre hisse la poulie haute : tout s'installe
   depuis le pont.</p>
   <figure class="defile" tabindex="0"><img src="schemas/vue-ensemble.svg" width="900" height="700" loading="lazy" alt="Vue d'ensemble à l'échelle : mât de 14,17 m, pataras d'environ 15,1 m, course de 11,2 m"></figure>
   <div class="defile" tabindex="0"><table class="cotes">
@@ -88,70 +89,69 @@ layout: null
     <tbody>
       <tr><th scope="row">Course</th><td>11,2 m</td></tr>
       <tr><th scope="row">Épouvantail</th><td>350 g au plus, tissu sombre et rubans, nez en mousse</td></tr>
-      <tr><th scope="row">Sandow</th><td>5 mm de diamètre, 6,1 m au repos, 12,2 m tendu</td></tr>
-      <tr><th scope="row">Tension au verrou</th><td>20 à 33 N (2 à 3,4 kg)</td></tr>
-      <tr><th scope="row">Énergie stockée</th><td>61 à 101 J</td></tr>
-      <tr><th scope="row">Alimentation</th><td>12 V du bord, moins de 4 Ah par jour</td></tr>
+      <tr><th scope="row">Boucle</th><td>27,7 m de bout de 3 mm, tendue à 30 N par brin (3 kg)</td></tr>
+      <tr><th scope="row">Vitesse</th><td>5 m/s, soit 18 km/h</td></tr>
+      <tr><th scope="row">Moteur</th><td>12 V, 150 W, sur le pont</td></tr>
+      <tr><th scope="row">Alimentation</th><td>12 V du bord, moins de 3 Ah par jour</td></tr>
     </tbody>
   </table></div>
   <div class="pile">
-    <figure><div class="defile" tabindex="0"><img src="schemas/epouvantail.svg" loading="lazy" alt="Le chariot haut et l'épouvantail, guidé par deux mousquetons"></div>
-      <figcaption>Le chariot haut et l'épouvantail, guidé par deux mousquetons de foc.</figcaption></figure>
-    <figure><div class="defile" tabindex="0"><img src="schemas/poste-bas.svg" loading="lazy" alt="Le poste bas : verrou, danseur, extracteur, tambour et seau"></div>
-      <figcaption>Le poste bas. L'extracteur, qui pousse le mou hors du treuil, est la pièce la plus incertaine.</figcaption></figure>
+    <figure><div class="defile" tabindex="0"><img src="schemas/epouvantail.svg" loading="lazy" alt="La poulie haute et l'épouvantail, guidé par deux mousquetons"></div>
+      <figcaption>La poulie haute et l'épouvantail. Un anneau empêche les deux brins de s'emmêler.</figcaption></figure>
+    <figure><div class="defile" tabindex="0"><img src="schemas/poste-bas.svg" loading="lazy" alt="Le poste bas : poulie motrice, capot, tendeur et coffret"></div>
+      <figcaption>Le poste bas. L'adhérence du bout mouillé sur la poulie motrice est le point le plus incertain.</figcaption></figure>
   </div>
 </section>
 
 <section>
-  <h2>Le tir calculé</h2>
-  <p>Le fabricant du sandow donne une fourchette de force large. Un sandow fort atteint la butée haute en 1,1 s,
-  avec une pointe à 15 m/s. Un sandow faible s'arrête à 8,7 m, ce qui suffit encore. Un sandow de 4 mm, prévu au
-  départ, serait trop juste.</p>
-  <figure class="defile" tabindex="0"><img src="schemas/profil-tir.svg" width="760" height="395" loading="lazy" alt="Distance et vitesse pendant le tir, pour un sandow de 5 mm fort et faible"></figure>
+  <h2>La montée calculée</h2>
+  <p>À 5 m/s, l'épouvantail franchit les trois premiers mètres en 0,85 s et arrive en haut en 2,7 s. À la main, vers
+  2 m/s, il lui faut près de 6 s. Personne ne sait encore quelle vitesse suffit à faire fuir ces oiseaux.</p>
+  <figure class="defile" tabindex="0"><img src="schemas/profil-passage.svg" width="760" height="395" loading="lazy" alt="Distance et vitesse pendant la montée, à 5 m/s et à 2 m/s"></figure>
   <p>Le calcul se refait avec les cotes mesurées à bord, grâce au script
   <a href="{{ site.depot }}/blob/main/outils/dimensionnement.py"><code>dimensionnement.py</code></a>.
   <a href="specification.html#5-dimensionnement">Dimensionnement détaillé</a></p>
 </section>
 
 <section>
-  <h2>Pourquoi une catapulte</h2>
-  <p>La comparaison pondérée ne la place pas en tête : elle arrive quatrième sur cinq. Le choix repose sur un pari,
-  que seul un départ très brutal fait fuir ces oiseaux. S'il est perdu, la boucle motorisée réutilise la drisse,
-  l'épouvantail et les mousquetons.</p>
+  <h2>Pourquoi une boucle motorisée</h2>
+  <p>C'est la mieux notée des solutions mécaniques. Le projet était d'abord parti sur une catapulte à élastique, d'où
+  son nom : plus brutale au départ, mais elle stocke beaucoup d'énergie et met 2 min 30 à se réarmer. Les cris de
+  détresse font mieux sur le papier, et restent un complément possible.</p>
   <table class="barres">
     <caption>Total sur 105, notes attribuées avant tout essai</caption>
     <tbody>
       <tr><th scope="row">Cris de détresse</th><td><span style="--v:88"></span>88</td></tr>
-      <tr><th scope="row">Boucle motorisée rapide</th><td><span style="--v:80"></span>80</td></tr>
+      <tr class="retenue"><th scope="row">Boucle rapide (retenue)</th><td><span style="--v:80"></span>80</td></tr>
       <tr><th scope="row">Boucle motorisée lente</th><td><span style="--v:75"></span>75</td></tr>
-      <tr class="retenue"><th scope="row">Catapulte (retenue)</th><td><span style="--v:63"></span>63</td></tr>
+      <tr><th scope="row">Catapulte</th><td><span style="--v:63"></span>63</td></tr>
       <tr><th scope="row">Secoueur de gréement</th><td><span style="--v:56"></span>56</td></tr>
     </tbody>
   </table>
   <p><a href="matrice-decision.html">Notes et poids</a>, <a href="solutions.html">toutes les pistes étudiées</a>,
-  <a href="decisions/0001-catapulte-a-sandow.html">décision et conditions d'abandon</a></p>
+  <a href="decisions/0002-boucle-motorisee-rapide.html">décision et conditions d'abandon</a></p>
 </section>
 
 <section>
-  <h2>Quand tirer</h2>
-  <p>D'abord au bouton. Ensuite, un capteur préviendra la catapulte par le réseau du bord. Rien n'est choisi :
+  <h2>Quand partir</h2>
+  <p>D'abord au bouton. Ensuite, un capteur préviendra le système par le réseau du bord. Rien n'est choisi :
   reconnaître les cris au micro, filmer le mât depuis le pont, capter les mouvements ou les vibrations, ou simplement
-  tirer à intervalles variables. <a href="domaine.html#pistes-de-détection">Pistes de détection</a></p>
-  <p>Une carte ESP32 décidera du tir : 3 par visite et 20 par jour au plus, seulement de jour, jamais au-delà de
+  partir à intervalles variables. <a href="domaine.html#pistes-de-détection">Pistes de détection</a></p>
+  <p>Une carte ESP32 décidera du départ : 3 salves par visite et 20 par jour au plus, seulement de jour, jamais au-delà de
   8 m/s de vent. <a href="specification.html#7-électricité-et-commande">Électricité et commande</a></p>
 </section>
 
 <section>
   <h2>Sécurité</h2>
-  <p>Un sandow tendu au-dessus d'un bateau habité impose des règles :</p>
+  <p>Un objet et un bout qui filent sur un bateau habité imposent des règles :</p>
   <ul>
-    <li>pas de tir si la goupille est en place ou l'arrêt d'urgence enfoncé ;</li>
-    <li>une coupure de courant laisse le verrou fermé ;</li>
-    <li>tout effort ou durée anormale du treuil arrête le cycle ;</li>
-    <li>le système n'est jamais armé en navigation, par vent fort ou pendant une intervention.</li>
+    <li>pas de mouvement si l'arrêt d'urgence est enfoncé ou le capot de la poulie ouvert ;</li>
+    <li>le bout patine avant que l'effort ne devienne dangereux ;</li>
+    <li>après une coupure de courant, rien ne repart à pleine vitesse ;</li>
+    <li>le système est coupé en navigation, par vent fort ou pendant une intervention.</li>
   </ul>
   <p>Un risque demeure : un oiseau posé sur le pataras peut être touché. Le nez en mousse et la masse
-  limitée réduisent le choc, et les premiers tirs seront filmés. Si un oiseau est touché, on arrête.
+  limitée réduisent le choc, et les premiers passages seront filmés. Si un oiseau est touché, on arrête.
   <a href="specification.html#8-sécurité">Tous les risques</a></p>
 </section>
 
@@ -161,11 +161,11 @@ layout: null
   <div class="defile" tabindex="0"><table class="budget">
     <thead><tr><th scope="col">Étape</th><th scope="col">Budget</th><th scope="col">Contenu</th><th scope="col">On continue si</th></tr></thead>
     <tbody>
-      <tr><th scope="row">A. Essai manuel</th><td>≈ 50 €</td><td>matériel minimum : nœud largable, tir à la ficelle, réarmement à la main</td><td>les oiseaux des haubans partent aussi, assez longtemps, et rien ne se coince</td></tr>
-      <tr><th scope="row">B. Motorisation</th><td>≈ 720 €</td><td>poste bas, treuil, verrou commandé, bouton</td><td>50 cycles sur table puis 20 à bord, sans intervention</td></tr>
-      <tr><th scope="row">C. Automatisation</th><td>≈ 150 €</td><td>détection, vent, présence à bord</td><td>deux semaines de marche surveillée</td></tr>
+      <tr><th scope="row">A. Essai manuel</th><td>≈ 65 €</td><td>à la main avec la drisse, puis avec une boucle et une visseuse</td><td>les oiseaux des haubans partent aussi, assez longtemps, et rien ne se coince</td></tr>
+      <tr><th scope="row">B. Motorisation</th><td>≈ 460 €</td><td>poste bas, moteur, bouton</td><td>50 passages lents puis 50 rapides, sans intervention</td></tr>
+      <tr><th scope="row">C. Automatisation</th><td>≈ 140 €</td><td>détection, vent, présence à bord</td><td>deux semaines de marche surveillée</td></tr>
     </tbody>
-    <tfoot><tr><th scope="row">Total</th><td>≈ 920 €</td><td colspan="2">ports et imprévus compris (25 %), hors matériel de détection</td></tr></tfoot>
+    <tfoot><tr><th scope="row">Total</th><td>≈ 665 €</td><td colspan="2">ports et imprévus compris (25 %), hors matériel de détection</td></tr></tfoot>
   </table></div>
   <p>Un peu moins de la moitié du montant vient de prix relevés, le reste est estimé. <a href="liste-achats.html">Liste d'achats</a></p>
 </section>
@@ -176,7 +176,7 @@ layout: null
     <li>Les oiseaux des haubans fuient-ils aussi, ou seulement ceux du pataras et de la tête de mât ?</li>
     <li>En combien de temps reviennent-ils, et s'habituent-ils ?</li>
     <li>Le pataras est-il d'une seule pièce, et de quel diamètre ?</li>
-    <li>Quel bruit fait le tir, et qu'en dit le port ?</li>
+    <li>Quel bruit fait un passage, et qu'en dit le port ?</li>
   </ul>
 </section>
 
@@ -190,6 +190,6 @@ layout: null
 
 </main>
 {% include pied.html %}
-<script src="{{ '/assets/tir.js' | relative_url }}" type="module"></script>
+<script src="{{ '/assets/passage.js' | relative_url }}" type="module"></script>
 </body>
 </html>

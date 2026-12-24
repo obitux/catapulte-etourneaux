@@ -1,28 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="sans-serif" font-size="12" fill="#2C2C2C" role="img"><title>Détail du chariot haut et de l'épouvantail</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="sans-serif" font-size="12" fill="#2C2C2C" role="img"><title>Détail de la poulie haute et de l'épouvantail</title>
 <rect width="820" height="520" fill="#fff"/>
-<text x="24" y="32" font-size="15" font-weight="bold">Chariot haut</text><text x="420" y="32" font-size="15" font-weight="bold">Épouvantail</text>
+<text x="24" y="32" font-size="15" font-weight="bold">Poulie haute</text><text x="420" y="32" font-size="15" font-weight="bold">Épouvantail</text>
 <path d="M400 20V500" stroke="#E3E3E3"/>
-<g transform="translate(30 0)"><path d="M110 60V490" stroke="#878787" stroke-width="6"/>
-<path d="M136 60V188" stroke="#2C2C2C" stroke-width="3"/>
-<circle cx="136" cy="204" r="16" fill="none" stroke="#5E5E5E" stroke-width="5"/>
-<path d="M122 204Q94 188 94 204T122 210" fill="none" stroke="#854F0B" stroke-width="5"/>
-<path d="M136 220V236" stroke="#5E5E5E" stroke-width="4"/><circle cx="136" cy="240" r="7" fill="#D1D1D1" stroke="#5E5E5E" stroke-width="2"/>
-<rect x="92" y="262" width="36" height="46" rx="8" fill="#F2E3B8" stroke="#854F0B"/>
-<path d="M136 247V490" stroke="#7F77DD" stroke-width="5"/>
-<g stroke="#878787"><path d="M144 110H190M156 204H190M88 200H70M145 240H190M130 285H190M140 400H190"/></g>
-<text x="194" y="114">Drisse porteuse</text><text x="194" y="208">Anneau inox</text><text x="66" y="196" text-anchor="end">Mousqueton</text><text x="66" y="211" text-anchor="end">bronze</text><text x="194" y="244">Émerillon</text><text x="194" y="282">Tampon de mousse,</text><text x="194" y="297">deuxième butée</text><text x="194" y="404">Sandow 5 mm</text>
+<g transform="translate(30 0)"><path d="M90 60V490" stroke="#878787" stroke-width="6"/>
+<path d="M146 60V170" stroke="#2C2C2C" stroke-width="3"/>
+<path d="M136 170H156V214H136Z" fill="#D1D1D1" stroke="#5E5E5E" stroke-width="2"/>
+<path d="M136 192Q74 172 74 192T136 200" fill="none" stroke="#854F0B" stroke-width="5"/>
+<path d="M120 234V490M172 234V490" stroke="#1D9E75" stroke-width="4"/>
+<circle cx="146" cy="234" r="26" fill="#fff" stroke="#5E5E5E" stroke-width="5"/><circle cx="146" cy="234" r="4" fill="#5E5E5E"/>
+<rect x="74" y="284" width="40" height="46" rx="8" fill="#F2E3B8" stroke="#854F0B"/>
+<g stroke="#878787"><path d="M150 110H206M176 234H206M70 192H60M114 305H206M176 400H206"/></g>
+<text x="210" y="114">Drisse porteuse</text><text x="210" y="238">Poulie à billes</text><text x="56" y="190" text-anchor="end">Mousqueton :</text><text x="56" y="205" text-anchor="end">empêche</text><text x="56" y="220" text-anchor="end">la vrille</text><text x="210" y="302">Tampon de mousse,</text><text x="210" y="317">butée de secours</text><text x="210" y="397">Bout sans fin, 3 mm :</text><text x="210" y="412">un brin monte,</text><text x="210" y="427">l'autre descend</text>
 </g>
 <path d="M640 60V490" stroke="#878787" stroke-width="6"/>
-<path d="M666 60V126" stroke="#7F77DD" stroke-width="5"/>
+<path d="M668 60V150M668 360V490M694 60V490" stroke="#1D9E75" stroke-width="4"/>
 <path d="M612 150Q640 96 672 150Z" fill="#F2E3B8" stroke="#854F0B"/>
 <path d="M664 150L664 360L452 330Z" fill="#D85A30" stroke="#993C1D" stroke-width="1.5"/>
 <path d="M664 150L452 330M664 256L558 240M664 360L452 330" stroke="#2C2C2C" stroke-width="2.5"/>
 <g fill="none" stroke="#854F0B" stroke-width="5"><path d="M664 172Q622 160 622 174T664 184M664 338Q622 326 622 340T664 350"/></g>
 <g fill="none" stroke="#7A3518" stroke-width="3"><path d="M462 334q-16 20 0 40t0 40M500 340q-14 20 0 40t0 40M540 345q-14 20 0 40t0 40M580 351q-14 20 0 40t0 40"/></g>
-<path d="M654 360V404Q664 420 674 404V360" fill="none" stroke="#5E5E5E" stroke-width="4"/>
-<path d="M674 366Q700 430 690 490" fill="none" stroke="#1D9E75" stroke-width="3"/><circle cx="688" cy="410" r="5" fill="#fff" stroke="#A32D2D" stroke-width="2"/>
-<g stroke="#878787"><path d="M676 90H706M676 130H706M668 180H706M586 214H560M696 410H716M679 396L716 376M668 300H706"/></g>
-<text x="710" y="94">Sandow</text><text x="710" y="128">Nez en mousse,</text><text x="710" y="143">amortit un choc</text><text x="710" y="184">Mousqueton</text><text x="556" y="218" text-anchor="end">Jonc de fibre, 4 mm</text><text x="710" y="304">Tissu sombre</text><text x="720" y="376">Étrier inox</text><text x="720" y="414">Fusible 120 N</text><text x="480" y="440">Rubans légers</text>
+<path d="M664 262H686" stroke="#5E5E5E" stroke-width="3"/><circle cx="694" cy="262" r="8" fill="none" stroke="#5E5E5E" stroke-width="3"/><circle cx="668" cy="372" r="5" fill="#2C2C2C"/>
+<g stroke="#878787"><path d="M698 90H716M672 134H716M668 180H716M586 214H560M703 262H716M664 316H716M674 372H716"/></g>
+<text x="720" y="94">Brin libre</text><text x="720" y="132">Nez en mousse</text><text x="720" y="184">Mousqueton</text><text x="556" y="218" text-anchor="end">Jonc de fibre, 4 mm</text><text x="720" y="259">Anneau : tient</text><text x="720" y="274">le brin libre</text><text x="720" y="320">Tissu sombre</text><text x="720" y="376">Nœud d'attache</text><text x="480" y="440">Rubans légers</text>
 <path d="M440 150V360" stroke="#5E5E5E"/><path d="M434 150H446M434 360H446" stroke="#5E5E5E"/><text x="432" y="258" text-anchor="end">0,5 m</text>
 <path d="M452 474H664M452 468V480M664 468V480" stroke="#5E5E5E" fill="none"/><text x="556" y="492" text-anchor="middle">0,5 m</text>
 </svg>
